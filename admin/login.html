@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ورود مدیر | پنل فروشگاه</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    body{min-height:100vh;display:grid;place-items:center;background:var(--bg,#f6f6f6);font-family:Vazirmatn,Tahoma,sans-serif;padding:24px}
+    .login-card{width:min(100%,430px);background:#fff;border:1px solid #e8e8e8;border-radius:18px;padding:28px;box-shadow:0 12px 40px #0000000b}
+    .login-card h1{font-size:22px;margin:0 0 8px}.login-card p{color:#777;margin:0 0 22px}.login-card .fld{display:block;margin:14px 0}.login-card input{width:100%;margin-top:7px}.login-card button{width:100%;margin-top:8px}.login-error{color:#b42318;min-height:24px;font-size:13px;margin-top:10px}.login-help{font-size:12px;color:#777;margin-top:12px}
+  </style>
+</head>
+<body>
+  <main class="login-card">
+    <h1>ورود به پنل مدیریت</h1>
+    <p>با ایمیل یا شماره موبایل حساب مدیر وارد شوید.</p>
+    <form id="loginForm">
+      <label class="fld">ایمیل یا شماره موبایل<input name="identifier" autocomplete="username" required></label>
+      <label class="fld">رمز عبور<input name="password" type="password" autocomplete="current-password" required></label>
+      <button class="btn-red" type="submit" id="loginButton">ورود</button>
+      <div class="login-error" id="loginError" role="alert"></div>
+    </form>
+    <div class="login-help">ورود و دسترسی‌های مدیر توسط بک‌اند بررسی می‌شود.</div>
+  </main>
+
+  <script src="../assets/js/admin/config.js?v=2"></script>
+  <script src="../assets/js/admin/api.js?v=5"></script>
+  <script>
+    const form = document.getElementById('loginForm');
+    const errorBox = document.getElementById('loginError');
+    const button = document.getElementById('loginButton');
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      errorBox.textContent = '';
+      button.disabled = true;
+      try {
+        const result = await API.request('/login', { method: 'POST', body: {
+          identifier: form.identifier.value.trim(),
+          password: form.password.value
+        }});
+        const token = result.token || result.access_token;
+        if (!token) throw new Error(result.message || 'توکن ورود از بک‌اند دریافت نشد.');
+        localStorage.setItem(APP_CONFIG.TOKEN_KEY, token);
+        location.replace('index.html#/products');
+      } catch (error) {
+        errorBox.textContent = error.message || 'ورود انجام نشد. اطلاعات را بررسی کنید.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

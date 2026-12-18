@@ -1,0 +1,2404 @@
+:root{
+    --white-color : #FFF;
+    --black-color : #000;
+    --Brown-color : #ac7f5e;
+    --red-color : #fa131b;
+    --secendery-color : #686868;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* شروع استایل یوزر */
+.user{
+    width: 95%;
+    margin: 10px 2.5%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 25px;
+}
+.dashbord-user{
+   width: 25%;
+   height: auto;
+   border: 1px solid var(--black-color);
+   border-radius: 15px;
+   display: flex;
+   flex-direction: column;
+   padding: 40px;
+   gap: 25px;
+}
+.dashbord-box{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    gap: 15px;
+}
+.dashbord-box i{
+    font-size: 25px;
+    color: var(--black-color);
+}
+.dashbord-box span{
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--black-color);
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+.style{
+    box-shadow: 0px 5px 10px var(--black-color);
+    border-radius: 10px;
+    padding: 15px;
+}
+.dashbord-box span:hover{
+    text-shadow: 0 2px 10px var(--red-color);
+}
+.name{
+    background-color: var(--red-color);
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+.name i , 
+.name span{
+    color: var(--white-color);
+}
+.exit i , 
+.exit span{
+    color: var(--red-color);
+}
+
+.Order-user ,
+.favorites-user ,
+.seting-user{
+    width: 75%;
+    height: auto;
+    border: 1px solid var(--black-color);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+/* استایل صفحه سفارشات داشبورد */
+.Order-user-title{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.Order-user-title span{
+    color: var(--red-color);
+    font-size: 25px;
+    font-weight: bold;
+}
+.Order-user-title p{
+    color: var(--black-color);
+    font-size: 17px;
+    font-weight: bold;
+}
+.Order-status{
+    width: 90%;
+    margin: 35px 5%;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px var(--black-color);
+    padding: 15px;
+    cursor: pointer;
+}
+.Order-status p{
+    font-size: 17px;
+    font-weight: bold;
+}
+.stylered{
+    color: var(--red-color);
+}
+
+.box-order{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.info-order{
+    width: 95%;
+    margin: 0 2.5%;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 5px 15px var(--black-color);
+    border-radius: 15px;
+}
+.info-order-img{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+.info-order-img button{
+    font-size: 40px;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    color: var(--Brown-color);
+    background : none;
+    border: none;
+}
+.info-order-img button i{
+    color: var(--red-color);
+}
+.info-order-img button:hover{
+    transform: scale(1.1);
+}
+.info-order-img button:active{
+    transform: translateY(-3px);
+}
+.info-order-img img{
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+.info-order-text{
+    display: flex;
+    flex-direction: column;
+    align-items : end;
+    gap: 15px;
+}
+.info-order-text span{
+    font-size: 15px;
+    font-weight: bold;
+}
+.Delivered-text{
+    color: green;
+}
+.Transit-text{
+    color: blue;
+}
+.Returned-text{
+    color: red;
+}
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px 0;
+    direction: rtl;
+}
+.page-numbers {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.page-number {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--white-color);
+    color: var(--black-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+.page-number:hover {
+    background-color: var(--red-color);
+    color: var(--white-color);
+}
+.page-number.active {
+    background-color: var(--red-color);
+    color: var(--white-color);
+}
+.pagination-dots {
+    font-size: 18px;
+    color: var(--black-color);
+    padding: 0 2px;
+}
+.pagination-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--white-color);
+    color: var(--black-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+.pagination-btn:hover {
+    background-color: var(--red-color);
+    color: var(--white-color);
+}
+.pagination-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+/* استایل صفحه سفارشات داشبورد */
+
+/* استایل صفحه موردعلاقه های داشبورد */
+.favorites-box{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5%;
+    margin-top: 25px;
+}
+.Devices-card {
+  height: 340px;
+  width: 30%;
+  background: var(--white-color);
+  border-radius: 20px;
+  position: relative;
+  padding: 15px 10px 15px 10px;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.8);
+}
+.bookmark{
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+.Devices-image {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+.Devices-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center; 
+}
+.Devices-info {
+    display: flex;
+    flex-direction: column;
+    direction: rtl;
+    text-align: center;
+}
+.title-Devices{
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+.price-Devices {
+  direction: rtl;
+  display: inline-block;
+  align-items: center;
+}
+.price {
+  font-size: 14px;
+  font-weight: bold;
+}
+.box-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+}
+.Devices-btn {
+  display: block;
+  width: 80%;
+  height: 30px;
+  border: none;
+  border-radius: 10px;
+  background: var(--red-color);
+  color: var(--white-color);
+  font-size: 15px;
+  font-weight: bold;
+  padding: 0 15px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+.Devices-btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px var(--red-color);
+} 
+.favorites-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 50px 0 10px 0;
+    direction: rtl;
+}
+#favoritesPageNumbers {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.favorites-pagination .page-number {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--white-color);
+    color: var(--black-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+.favorites-pagination .page-number:hover {
+    background-color: var(--red-color);
+    color: var(--white-color);
+}
+.favorites-pagination .page-number.active {
+    background-color: var(--red-color);
+    color: var(--white-color);
+}
+.favorites-pagination .pagination-dots {
+    font-size: 18px;
+    color: var(--black-color);
+    padding: 0 2px;
+}
+.favorites-pagination .pagination-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--white-color);
+    color: var(--black-color);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+.favorites-pagination .pagination-btn:hover:not(:disabled) {
+    background-color: var(--red-color);
+    color: var(--white-color);
+}
+.favorites-pagination .pagination-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+/* استایل صفحه موردعلاقه های داشبورد */
+
+/* استایل صفحه ذخیره اطلاعات  داشبورد */
+.Identification{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr); 
+    gap: 30px;
+    margin-top: 30px;
+}
+.Identification-phone{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(1, 1fr); 
+    gap: 30px;
+    margin-top: 30px;
+}
+.Identification-location{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px
+}
+.input-box{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.input-box label{
+    font-size: 20px;
+    font-weight: bold;
+}
+.input-box input{
+    width: 100%;
+    height: 70px;
+    border: none;
+    box-shadow: 0 5px 15px var(--black-color);
+    border-radius: 15px;
+    padding: 15px;
+}
+.input-box input::placeholder{
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--secendery-color);
+}
+.input-box input:focus{
+    box-shadow: 0 5px 15px var(--red-color);
+    outline: none;
+}
+.seting-user input{
+    font-weight: bold;
+    font-size: 15px;
+    transition: border-color 0.2s, outline-color 0.2s;
+}
+.Identification + .Order-user-title {
+    margin-top: 50px;
+}
+.save-btn-box{
+    width: 100%;
+    justify-content:end ;
+    display: flex;
+    margin-top: 35px;
+}
+.save-btn{
+    width: 150px;
+    height: 50px;
+    background-color: var(--red-color);
+    color: var(--white-color);
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    transition: all 0.5s ease;
+}
+.save-btn:hover{
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px var(--red-color);
+}
+.save-btn:active{
+    transform: translateY(-3px);
+}
+
+.seting-user input.profile-invalid {
+    border: 1px solid #dc3545;
+    outline: 1px solid #dc3545;
+    box-shadow: 0 5px 15px red;
+}
+
+.seting-user input.profile-valid {
+    border: 1px solid #198754;
+    outline: 1px solid #198754;
+    box-shadow: 0 5px 15px green;
+}
+
+.seting-user input.profile-saved {
+    border: 1px solid #0d6efd;
+    outline: 1px solid #0d6efd;
+    box-shadow: 0 5px 15px blue;
+}
+
+.profile-error {
+    display: block;
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 5px;
+    line-height: 1.8;
+}
+
+/* استایل صفحه ذخیره اطلاعات  داشبورد */
+
+
+
+/*  مودال جزئیات */
+
+.order-modal-overlay{
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    padding: 16px;
+    overflow-y: auto;
+    background-color: rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+.order-modal-overlay.is-open{
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0s;
+}
+.order-modal-overlay .order-card-modal{
+    position: relative;
+    margin: auto;
+    width: min(900px, 100%);
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+    padding: 32px;
+    border-radius: 20px;
+    background-color: var(--white-color, #fff);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    transform: translateY(16px) scale(0.97);
+    transition: transform 0.25s ease;
+}
+.order-modal-overlay.is-open .order-card-modal{
+    transform: none;
+}
+.order-modal-close{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background-color: #f1f1f1;
+    color: var(--black-color, #000);
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.order-modal-close:hover{
+    background-color: var(--red-color, #fa131b);
+    color: #fff;
+    transform: scale(1.08);
+}
+/* استایل پنجره مودال */
+.order-card-modal {
+    width: 56%;
+    margin: 30px 20%;
+    padding: 15px 60px;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: stretch;
+    background: #fff;
+    border: 2px solid var(--black-color);
+    border-radius: 12px;
+    font-family: Tahoma, sans-serif;
+    direction: rtl;
+}
+/* اطلاعات سفارش */
+
+.order-info-modal {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    min-width: 0;
+}
+.order-header-modal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-size: 13px;
+}
+.order-date-modal {
+    color: var(--secendery-color);
+    font-size: 15px;
+    font-weight: bold;
+}
+.order-number-modal {
+    color: var(--secendery-color);
+    font-size: 15px;
+    font-weight: bold;
+}
+.order-product-title {
+    font-size: 15px;
+    line-height: 1.9;
+    font-weight: bold;
+    color: var(--black-color);
+    margin: 0 0 30px;
+}
+
+/* ویژگی های محصول */
+.order-detail-modal {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    color: var(--black-color);
+    font-size: 15px;
+    font-weight: bold;
+}
+.detail-label-modal {
+    white-space: nowrap;
+    font-size: 13px;
+    font-weight: bold;
+}
+.color-circle-modal {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    border: 2px solid var(--black-color);
+    border-radius: 50%;
+}
+.memory-value-modal {
+    width: 145px;
+    height: 35px;
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--black-color);
+    background: var(--white-color);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px var(--black-color);
+}
+.price-detail-modal {
+    margin-bottom: 30px;
+}
+.order-price-modal {
+    color: var(--red-color);
+    font-size: 20px;
+    white-space: nowrap;
+}
+
+/* دکمه های وضعیت سفارش */
+.order-status-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 35px;
+}
+.status-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 13px 17px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: bold;
+}
+#delivered-btn {
+    width: 230px;
+    height: 50px;
+    padding: 10px 30px;
+    color: var(--white-color);
+    background: green;
+    font-size: 15px;
+}
+#transit-btn{ 
+    width: 230px;
+    height: 50px;
+    padding: 10px 30px;
+    color: var(--white-color);
+    background-color: blue; 
+    font-size: 15px;
+}
+#returned-btn{
+    width: 230px;
+    height: 50px;
+    padding: 10px 30px;
+    color: var(--white-color);
+     background-color: red;
+    font-size: 15px; 
+    }
+/* عکس ها */
+.details-img{
+    width: 50%;
+    border: 1px solid var(--black-color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 10px;
+    box-sizing: border-box;
+    box-shadow: 0px 5px 10px var(--black-color);
+}
+.details-img .main-img{
+    width: 230px;
+    height: auto;
+    border-radius: 10px;
+}
+.imgs{
+    display: flex;
+    flex-direction: row;
+    align-items: center;    
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 30px;
+    box-sizing: border-box;
+}
+.imgs img{
+    width: 50px;
+    height: auto;
+    border-radius: 10px;
+}
+.imgs button{ 
+    width: 30px; 
+    height: 30px; 
+    padding: 0; 
+    cursor: pointer;
+    background: var(--white-color);
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0px 3px 10px var(--black-color);
+} 
+.imgs button:active{
+    transform: translateY(-2px);
+}
+.imgs-window { 
+    flex: 1; 
+    min-width: 0; 
+    overflow: hidden; 
+} 
+.imgs-track { 
+    display: flex; 
+    flex-direction: row; 
+    gap: 5px; transition: 
+    transform 0.4s ease; 
+} 
+.imgs-track img { 
+    flex: 0 0 calc((100% - 10px) / 3); 
+    width: calc((100% - 10px) / 3); 
+    height: auto; 
+    box-sizing: border-box; 
+    border-radius: 10px; 
+    cursor: pointer; 
+}
+/* استایل پنجره مودال */
+
+@media (prefers-reduced-motion: reduce){
+    .order-modal-overlay,
+    .order-modal-overlay 
+    .order-card-modal{
+        transition: none;
+    }
+}
+
+.hidden{
+    display: none;
+}
+
+@media(max-width : 1300px){
+.Devices-card {
+  height: 320px;
+  width: 30%;
+  border-radius: 15px;
+  padding-top: 20px;
+}
+.bookmark{
+  top: 5px;
+  right: 5px;
+  font-size: 15px;
+}
+.Devices-image {
+  width: 100%;
+  height: 180px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+.title-Devices{
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+.price {
+  font-size: 11px;
+}
+.box-btn{
+    margin-top: 10px;
+}
+.Devices-btn {
+  width: 80%;
+  height: 30px;
+  border-radius: 10px;
+  font-size: 15px;
+  padding: 0 12px;
+}
+}
+
+@media(max-width : 1280px){
+.dashbord-user{
+   width: 30%;
+   padding: 30px;
+}
+
+.Order-user ,
+.favorites-user ,
+.seting-user{
+    width: 70%;
+    padding: 30px;
+}
+}
+
+@media(max-width : 1080px){
+.user{
+    gap: 20px;
+}
+.dashbord-user{
+   width: 30%;
+   padding: 30px;
+   gap: 20px;
+}
+.dashbord-box{
+    gap: 10px;
+}
+.dashbord-box i{
+    font-size: 20px;
+    color: var(--black-color);
+}
+.dashbord-box span{
+    font-size: 16px;
+}
+.style{
+    padding: 12px;
+}
+
+.name{
+    padding: 12px;
+}
+.name i , 
+.name span{
+    color: var(--white-color);
+}
+.exit i , 
+.exit span{
+    color: var(--red-color);
+}
+
+.Order-user ,
+.favorites-user ,
+.seting-user{
+    width: 70%;
+    padding: 30px;
+}
+
+/* استایل صفحه سفارشات داشبورد */
+.Order-user-title{
+    gap: 12px;
+}
+.Order-user-title span{
+    font-size: 22px;
+}
+.Order-user-title p{
+    font-size: 15px;
+}
+.Order-status{
+    width: 90%;
+    margin: 30px 5%;
+}
+.Order-status p{
+    font-size: 15px;
+
+}
+
+.box-order{
+
+    gap: 15px;
+}
+.info-order{
+    width: 95%;
+    margin: 0 2.5%;
+    padding: 12px;
+}
+.info-order-img{
+    gap: 15px;
+}
+.info-order-img button{
+    font-size: 30px;
+    height: 30px;
+    width: 30px;
+}
+.info-order-img img{
+    width: 80px;
+    height: 80px;
+}
+.info-order-text{
+    gap: 12px;
+}
+.info-order-text span{
+    font-size: 12px;
+}
+.pagination {
+    gap: 8px;
+    margin: 25px 0;
+}
+.page-numbers {
+    gap: 6px;
+}
+.page-number {
+    width: 30px;
+    height: 30px;
+    font-size: 11px;
+}
+.pagination-dots {
+    font-size: 14px;
+}
+.pagination-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 14px;
+}
+
+.favorites-box{
+  gap: 5%;
+  margin-top: 20px;
+}
+.Devices-card {
+  height: 280px;
+  width: 30%;
+  border-radius: 15px;
+  padding-top: 20px;
+}
+.bookmark{
+  top: 5px;
+  right: 5px;
+  font-size: 15px;
+}
+.Devices-image {
+  width: 100%;
+  height: 150px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+.Devices-image img{
+  width: 100%;
+  height: 100%;
+}
+.title-Devices{
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+.price {
+  font-size: 11px;
+}
+.box-btn{
+    margin-top: 10px;
+}
+.Devices-btn {
+  width: 80%;
+  height: 22px;
+  border-radius: 10px;
+  font-size: 11px;
+  padding: 0 12px;
+}
+
+.favorites-pagination {
+    gap: 10px;
+    margin: 40px 0 10px 0;
+}
+#favoritesPageNumbers {
+    gap: 6px;
+}
+.favorites-pagination .page-number {
+    width: 32px;
+    height: 32px;
+    font-size: 11px;
+}
+.favorites-pagination .pagination-dots {
+    font-size: 15px;
+    padding: 0 2px;
+}
+.favorites-pagination .pagination-btn {
+    width: 35px;
+    height: 35px;
+    font-size: 15px;
+}
+
+.Identification{
+    gap: 20px;
+    margin-top: 25px;
+}
+.Identification-phone{
+    gap: 20px;
+    margin-top: 25px;
+}
+.Identification-location{
+    gap: 20px;
+    margin-top: 25px
+}
+.input-box{
+    gap: 15px;
+}
+.input-box label{
+    font-size: 17px;
+}
+.input-box input{
+    width: 100%;
+    height: 55px;
+    border-radius: 15px;
+    padding: 15px;
+}
+.input-box input::placeholder{
+    font-size: 13px;
+}
+.Identification + .Order-user-title {
+    margin-top: 35px;
+}
+.save-btn-box{
+    margin-top: 30px;
+}
+.save-btn{
+    width: 130px;
+    height: 45px;
+    font-size: 17px;
+    border-radius: 15px;
+    padding: 10px;
+}
+}
+
+@media(max-width : 900px){
+.favorites-box{
+  gap: 5%;
+  margin-top: 15px;
+}
+.Devices-card {
+  height: 225px;
+  width: 30%;
+  border-radius: 10px;
+  padding-top: 15px;
+}
+.bookmark{
+  top: 5px;
+  right: 5px;
+  font-size: 15px;
+}
+.Devices-image {
+  width: 100%;
+  height: 120px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+.title-Devices{
+  font-size: 9px;
+  margin-bottom: 5px;
+}
+.price-Devices {
+  margin-top: 5px;
+}
+.price {
+  font-size: 9px;
+}
+.box-btn{
+    margin-top: 5px;
+}
+.Devices-btn {
+  width: 80%;
+  height: 17px;
+  border-radius: 10px;
+  font-size: 9px;
+  padding: 0 12px;
+}
+
+.favorites-pagination {
+    gap: 10px;
+    margin: 30px 0 10px 0;
+}
+#favoritesPageNumbers {
+    gap: 6px;
+}
+.favorites-pagination .page-number {
+    width: 27px;
+    height: 27px;
+    font-size: 10px;
+}
+.favorites-pagination .pagination-dots {
+    font-size: 12px;
+    padding: 0 2px;
+}
+.favorites-pagination .pagination-btn {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+}
+}
+
+@media(max-width : 870px){
+.user{
+    gap: 15px;
+}
+.dashbord-user{
+   width: 30%;
+   padding: 20px;
+   gap: 16px;
+}
+.dashbord-box{
+    gap: 7px;
+}
+.dashbord-box i{
+    font-size: 16px;
+}
+.dashbord-box span{
+    font-size: 14px;
+}
+.style{
+    padding: 10px;
+}
+
+.name{
+    padding: 10px;
+}
+.name i , 
+.name span{
+    color: var(--white-color);
+}
+.exit i , 
+.exit span{
+    color: var(--red-color);
+}
+
+.Order-user ,
+.favorites-user ,
+.seting-user{
+    width: 70%;
+    padding: 20px;
+}
+
+/* استایل صفحه سفارشات داشبورد */
+.Order-user-title{
+    gap: 10px;
+}
+.Order-user-title span{
+    font-size: 17px;
+}
+.Order-user-title p{
+    font-size: 12px;
+}
+.Order-status{
+    width: 95%;
+    margin: 20px 2.5%;
+}
+.Order-status p{
+    font-size: 12px;
+
+}
+
+.box-order{
+    gap: 12px;
+}
+.info-order{
+    width: 95%;
+    margin: 0 2.5%;
+    padding: 12px;
+}
+.info-order-img{
+    gap: 10px;
+}
+.info-order-img button{
+    font-size: 20px;
+    height: 20px;
+    width: 20px;
+}
+.info-order-img img{
+    width: 70px;
+    height: 70px;
+}
+.info-order-text{
+    gap: 10px;
+}
+.info-order-text span{
+    font-size: 9px;
+}
+.pagination {
+    gap: 8px;
+    margin: 25px 0;
+}
+.page-numbers {
+    gap: 6px;
+}
+.page-number {
+    width: 27px;
+    height: 27px;
+    font-size: 10px;
+}
+.pagination-dots {
+    font-size: 13px;
+}
+.pagination-btn {
+    width: 27px;
+    height: 27px;
+    font-size: 13px;
+}
+
+/*  مودال جزئیات */
+.order-modal-overlay{
+    padding: 16px;
+}
+.order-modal-overlay .order-card-modal{
+    width: min(900px, 100%);
+    gap: 20px;
+    padding: 32px;
+    border-radius: 17px;
+}
+
+.order-modal-close{
+    top: 12px;
+    left: 12px;
+    width: 40px;
+    height: 40px;
+    font-size: 26px;
+}
+
+/* استایل پنجره مودال */
+.order-card-modal {
+    width: 60%;
+    margin: 20px 20%;
+    padding: 15px 40px;
+    gap: 20px;
+}
+/* اطلاعات سفارش */
+
+.order-info-modal {
+    width: 50%;
+}
+.order-header-modal {
+    gap: 10px;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    font-size: 10px;
+}
+.order-date-modal {
+    font-size: 12px;
+}
+.order-number-modal {
+    font-size: 12px;
+}
+.order-product-title {
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0 0 20px;
+}
+
+/* ویژگی های محصول */
+.order-detail-modal {
+    gap: 12px;
+    margin-bottom: 25px;
+    font-size: 12px;
+}
+.detail-label-modal {
+    font-size: 10px;
+}
+.color-circle-modal {
+    width: 25px;
+    height: 25px;
+}
+.memory-value-modal {
+    width: 125px;
+    height: 30px;
+    padding: 10px;
+    font-size: 11px;
+    border-radius: 10px;
+}
+.price-detail-modal {
+    margin-bottom: 20px;
+}
+.order-price-modal {
+    font-size: 16px;
+}
+
+/* دکمه های وضعیت سفارش */
+.order-status-buttons {
+    gap: 10px;
+    margin-top: 0px;
+}
+.status-btn {
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 10px;
+}
+#delivered-btn {
+    width: 210px;
+    height: 45px;
+    padding: 10px 20px;
+    font-size: 12px;
+}
+#transit-btn{ 
+    width: 210px;
+    height: 45px;
+    padding: 10px 20px;
+    font-size: 12px;
+}
+#returned-btn{
+    width: 210px;
+    height: 45px;
+    padding: 10px 20px;
+    font-size: 12px; 
+}
+/* عکس ها */
+.details-img{
+    width: 50%;
+    border-radius: 10px;
+    padding: 30px 10px;
+}
+.details-img .main-img{
+    width: 200px;
+    border-radius: 10px;
+}
+.imgs{  
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+}
+.imgs img{
+    width: 40px;
+    border-radius: 10px;
+}
+.imgs button{ 
+    width: 25px; 
+    height: 25px; 
+    box-shadow: 0px 5px 15px var(--black-color);
+} 
+
+.imgs-track img { 
+    flex: 0 0 calc((100% - 10px) / 3); 
+    width: calc((100% - 10px) / 3); 
+    border-radius: 10px; 
+}
+/* استایل پنجره مودال */
+}
+
+@media(max-width : 800px){
+
+.Identification{
+    gap: 15px;
+    margin-top: 20px;
+}
+.Identification-phone{
+    gap: 15px;
+    margin-top: 20px;
+}
+.Identification-location{
+    gap: 15px;
+    margin-top: 20px
+}
+.input-box{
+    gap: 12px;
+}
+.input-box label{
+    font-size: 12px;
+}
+.input-box input{
+    width: 100%;
+    height: 40px;
+    border-radius: 10px;
+    padding: 12px;
+    box-shadow: 0 2px 10px var(--black-color);
+}
+.input-box input::placeholder{
+    font-size: 8px;
+}
+.Identification + .Order-user-title {
+    margin-top: 25px;
+}
+.save-btn-box{
+    margin-top: 25px;
+}
+.save-btn{
+    width: 90px;
+    height: 30px;
+    font-size: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.seting-user input{
+    font-size: 10px;
+}
+}
+
+@media(max-width : 700px){
+.user{
+    gap: 10px;
+}
+.dashbord-user{
+   width: 30%;
+   padding: 10px;
+   gap: 14px;
+}
+.dashbord-box{
+    gap: 7px;
+}
+.dashbord-box i{
+    font-size: 13px;
+}
+.dashbord-box span{
+    font-size: 11px;
+}
+.style{
+    padding: 10px 8px;
+    border-radius: 10px;
+}
+
+.name{
+    padding: 8px;
+}
+.name i , 
+.name span{
+    color: var(--white-color);
+}
+.exit i , 
+.exit span{
+    color: var(--red-color);
+}
+
+.Order-user ,
+.favorites-user ,
+.seting-user{
+    width: 70%;
+    padding: 10px;
+}
+
+/* استایل صفحه سفارشات داشبورد */
+.Order-user-title{
+    gap: 10px;
+}
+.Order-user-title span{
+    font-size: 16px;
+}
+.Order-user-title p{
+    font-size: 12px;
+}
+.Order-status{
+    width: 96%;
+    margin: 20px 2%;
+}
+.Order-status p{
+    font-size: 9px;
+
+}
+
+.box-order{
+    gap: 10px;
+}
+.info-order{
+    width: 96%;
+    margin: 0 2%;
+    padding: 10px;
+}
+.info-order-img{
+    gap: 10px;
+}
+.info-order-img button{
+    font-size: 15px;
+    height: 15px;
+    width: 15px;
+}
+.info-order-img img{
+    width: 65px;
+    height: 65px;
+}
+.info-order-text{
+    gap: 7px;
+}
+.info-order-text span{
+    font-size: 7px;
+}
+.pagination {
+    gap: 8px;
+    margin: 25px 0;
+}
+.page-numbers {
+    gap: 6px;
+}
+.page-number {
+    width: 25px;
+    height: 25px;
+    font-size: 9px;
+}
+.pagination-dots {
+    font-size: 10px;
+}
+.pagination-btn {
+    width: 25px;
+    height: 25px;
+    font-size: 10px;
+}
+
+.favorites-box{
+  gap: 5%;
+  margin-top: 10px;
+}
+.Devices-card {
+  height: 175px;
+  width: 30%;
+  border-radius: 7px;
+  padding-top: 10px;
+}
+.bookmark{
+  top: 5px;
+  right: 5px;
+  font-size: 12px;
+}
+.Devices-image {
+  width: 100%;
+  height: 80px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.title-Devices{
+  font-size: 7px;
+  margin-bottom: 2px;
+}
+.price-Devices {
+  margin-top: 2px;
+}
+.price {
+  font-size: 7px;
+}
+.box-btn{
+  margin-top: 5px;
+}
+.Devices-btn {
+  width: 80%;
+  height: 15px;
+  border-radius: 7px;
+  font-size: 8px;
+  padding: 0 10px;
+}
+
+.favorites-pagination {
+    gap: 7px;
+    margin: 25px 0 10px 0;
+}
+#favoritesPageNumbers {
+    gap: 5px;
+}
+.favorites-pagination .page-number {
+    width: 24px;
+    height: 24px;
+    font-size: 8px;
+}
+.favorites-pagination .pagination-dots {
+    font-size: 10px;
+    padding: 0 2px;
+}
+.favorites-pagination .pagination-btn {
+    width: 25px;
+    height: 25px;
+    font-size: 10px;
+}
+}
+
+@media(max-width : 640px){
+/*  مودال جزئیات */
+.order-modal-overlay{
+    padding: 16px;
+}
+.order-modal-overlay .order-card-modal{
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.order-modal-close{
+    top: 10px;
+    left: 10px;
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+}
+
+/* استایل پنجره مودال */
+.order-card-modal {
+    padding: 15px 40px;
+    gap: 20px;
+}
+/* اطلاعات سفارش */
+
+.order-info-modal {
+    width: 45%;
+}
+.order-header-modal {
+    gap: 10px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 8px;
+}
+.order-date-modal {
+    font-size: 10px;
+}
+.order-number-modal {
+    font-size: 10px;
+}
+.order-product-title {
+    font-size: 10px;
+    line-height: 1.7;
+    margin: 0 0 15px;
+}
+
+/* ویژگی های محصول */
+.order-detail-modal {
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 10px;
+}
+.detail-label-modal {
+    font-size: 10px;
+}
+.color-circle-modal {
+    width: 20px;
+    height: 20px;
+}
+.memory-value-modal {
+    width: 110px;
+    height: 30px;
+    padding: 7px;
+    font-size: 10px;
+    border-radius: 8px;
+}
+.price-detail-modal {
+    margin-bottom: 20px;
+}
+.order-price-modal {
+    font-size: 14px;
+}
+
+/* دکمه های وضعیت سفارش */
+.status-btn {
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 10px;
+}
+#delivered-btn {
+    width: 160px;
+    height: 35px;
+    padding: 10px 20px;
+    font-size: 12px;
+}
+#transit-btn{ 
+    width: 160px;
+    height: 35px;
+    padding: 10px 20px;
+    font-size: 12px;
+}
+#returned-btn{
+    width: 160px;
+    height: 35px;
+    padding: 10px 20px;
+    font-size: 12px; 
+}
+/* عکس ها */
+.details-img{
+    width: 55%;
+    border-radius: 8px;
+    padding: 20px 10px;
+}
+.details-img .main-img{
+    width: 180px;
+    border-radius: 10px;
+}
+.imgs{  
+    gap: 10px;
+    width: 100%;
+    padding: 10px 0px;
+    margin-top: 20px;
+}
+.imgs img{
+    border-radius: 8px;
+}
+.imgs button{ 
+    width: 25px; 
+    height: 25px; 
+} 
+
+.imgs-track img { 
+    flex: 0 0 calc((100% - 10px) / 3); 
+    width: calc((100% - 10px) / 3); 
+    border-radius: 8px; 
+}
+/* استایل پنجره مودال */
+}
+
+@media(max-width : 600px){
+.Identification-phone {
+   display: grid;
+   grid-template-columns: repeat(1, 1fr);
+   grid-template-rows: repeat(1, 1fr);
+}
+}
+
+@media(max-width : 560px){
+.favorites-box{
+  margin-top: 10px;
+}
+.Devices-card {
+  height: 170px;
+  width: 30%;
+  border-radius: 10px;
+  padding-top: 10px;
+}
+.bookmark{
+  top: 5px;
+  right: 5px;
+  font-size: 11px;
+}
+.Devices-image {
+  width: 100%;
+  height: 80px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+.title-Devices{
+  font-size: 7px;
+  margin-bottom: 3px;
+}
+.price-Devices {
+  margin-top: 0px;
+}
+.price {
+  font-size: 7px;
+}
+.box-btn{
+    margin-top: 5px;
+}
+.Devices-btn {
+  width: 80%;
+  height: 15px;
+  border-radius: 7px;
+  font-size: 7px;
+  padding: 0 10px;
+}
+
+.favorites-pagination {
+    gap: 7px;
+    margin: 20px 0 10px 0;
+}
+#favoritesPageNumbers {
+    gap: 5px;
+}
+.favorites-pagination .page-number {
+    width: 24px;
+    height: 24px;
+    font-size: 8px;
+}
+.favorites-pagination .pagination-dots {
+    font-size: 10px;
+    padding: 0 2px;
+}
+.favorites-pagination .pagination-btn {
+    width: 25px;
+    height: 25px;
+    font-size: 10px;
+}
+}
+
+@media(max-width : 530px){
+.user{
+    gap: 7px;
+}
+.dashbord-user{
+   width: 30%;
+   padding: 7px;
+   border-radius: 7px;
+   gap: 15px;
+}
+.dashbord-box{
+    gap: 10px;
+}
+.dashbord-box i{
+    font-size: 11px;
+}
+.dashbord-box span{
+    font-size: 8px;
+}
+.style{
+    padding: 10px;
+}
+
+.name{
+    padding: 5px;
+}
+.name i , 
+.name span{
+    color: var(--white-color);
+}
+.exit i , 
+.exit span{
+    color: var(--red-color);
+}
+
+.Order-user ,
+.favorites-user ,
+.seting-user{
+    width: 70%;
+    padding: 7px;
+    border-radius: 7px;
+}
+
+/* استایل صفحه سفارشات داشبورد */
+.Order-user-title{
+    gap: 8px;
+}
+.Order-user-title span{
+    font-size: 13px;
+}
+.Order-user-title p{
+    font-size: 10px;
+}
+.Order-status{
+    width: 96%;
+    margin: 15px 2%;
+    padding: 10px;
+    border-radius: 10px;
+}
+.Order-status p{
+    font-size: 6px;
+}
+
+.box-order{
+    gap: 10px;
+}
+.info-order{
+    width: 96%;
+    margin: 0 2%;
+    padding: 8px 10px;
+    border-radius: 10px;
+}
+.info-order-img{
+    gap: 8px;
+}
+.info-order-img button{
+    font-size: 15px;
+    height: 15px;
+    width: 15px;
+}
+.info-order-img img{
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+}
+.info-order-text{
+    gap: 5px;
+}
+.info-order-text span{
+    font-size: 5px;
+}
+.pagination {
+    gap: 8px;
+    margin: 25px 0;
+}
+.page-numbers {
+    gap: 6px;
+}
+.page-number {
+    width: 20px;
+    height: 20px;
+    font-size: 7px;
+}
+.pagination-dots {
+    font-size: 10px;
+}
+.pagination-btn {
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+}
+}
+
+@media(max-width : 500px){
+
+/*  مودال جزئیات */
+.order-modal-overlay{
+    padding: 16px;
+}
+.order-modal-overlay .order-card-modal{
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.order-modal-close{
+    top: 10px;
+    left: 10px;
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+}
+
+/* استایل پنجره مودال */
+.order-card-modal {
+    padding: 15px 40px;
+    gap: 20px;
+}
+/* اطلاعات سفارش */
+
+.order-info-modal {
+    width: 60%;
+    align-items: center;
+}
+.order-header-modal {
+    gap: 10px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 8px;
+}
+.order-date-modal {
+    font-size: 10px;
+}
+.order-number-modal {
+    font-size: 10px;
+}
+.order-product-title {
+    font-size: 10px;
+    line-height: 1.7;
+    margin: 0 0 15px;
+}
+
+/* ویژگی های محصول */
+.order-detail-modal {
+    gap: 12px;
+    margin-bottom: 20px;
+    font-size: 10px;
+}
+.detail-label-modal {
+    font-size: 10px;
+}
+.color-circle-modal {
+    width: 20px;
+    height: 20px;
+}
+.memory-value-modal {
+    width: 110px;
+    height: 30px;
+    padding: 7px;
+    font-size: 10px;
+    border-radius: 8px;
+}
+.price-detail-modal {
+    margin-bottom: 20px;
+}
+.order-price-modal {
+    font-size: 14px;
+}
+
+/* دکمه های وضعیت سفارش */
+.status-btn {
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 10px;
+}
+#delivered-btn {
+    width: 160px;
+    height: 35px;
+    padding: 10px 20px;
+    font-size: 12px;
+}
+#transit-btn{ 
+    width: 160px;
+    height: 35px;
+    padding: 10px 20px;
+    font-size: 12px;
+}
+#returned-btn{
+    width: 160px;
+    height: 35px;
+    padding: 10px 20px;
+    font-size: 12px; 
+}
+/* عکس ها */
+.details-img{
+    width: 60%;
+    border-radius: 8px;
+    padding: 20px 10px;
+}
+.details-img .main-img{
+    width: 180px;
+    border-radius: 10px;
+}
+.imgs {  
+    gap: 10px;
+    width: 100%;
+    padding: 10px 0px;
+    margin-top: 20px;
+}
+.imgs img{
+    border-radius: 8px;
+}
+.imgs button{ 
+    width: 25px; 
+    height: 25px; 
+} 
+/* استایل پنجره مودال */
+}
+
+@media(max-width : 490px){
+.favorites-box{
+  margin-top: 7px;
+}
+.Devices-card {
+  height: 140px;
+  width: 30%;
+  border-radius: 7px;
+  padding-top: 10px;
+}
+.bookmark{
+  top: 5px;
+  right: 5px;
+  font-size: 10px;
+}
+.Devices-image {
+  width: 100%;
+  height: 60px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.title-Devices{
+  font-size: 5px;
+  margin-bottom: 0px;
+}
+.price {
+  font-size: 5px;
+}
+.box-btn{
+  margin-top: 5px;
+}
+.Devices-btn {
+  width: 90%;
+  height: 12px;
+  border-radius: 7px;
+  font-size: 5px;
+  padding: 0 5px;
+}
+
+.favorites-pagination {
+    gap: 7px;
+    margin: 20px 0 10px 0;
+}
+#favoritesPageNumbers {
+    gap: 5px;
+}
+.favorites-pagination .page-number {
+    width: 20px;
+    height: 20px;
+    font-size: 6px;
+}
+.favorites-pagination .pagination-dots {
+    font-size: 8px;
+    padding: 0 2px;
+}
+.favorites-pagination .pagination-btn {
+    width: 20px;
+    height: 20px;
+    font-size: 8px;
+}
+
+.seting-user input{
+    font-size: 7px;
+}
+}
+
+@media(max-width : 450px){
+body{
+    margin-top: 60px;
+}
+.navbar{
+    width: 20%;
+    right: -20px;
+    top: 20px;
+    padding: 0px 10px 10px 10px;
+    border-radius: 10px;
+    transition: all 1s ease;
+    margin-top: 10px;
+}
+.width{
+    background-color: white;
+}
+.hamburger {
+    right: -10px;
+    top: -8px;
+    font-size: 20px;
+}
+.navbar.menu-open .links {
+    gap: 3px;
+}
+.navbar.menu-open .nav-link {
+    font-size: 7px;
+}
+.navbar.menu-open .logo-title {
+    font-size: 13px;
+    margin-bottom: 0px;
+}
+.navbar.menu-open .icon-nav {
+    margin-top: 0px;
+    gap: 10px;
+    font-size: 12px;
+}
+}
+
+@media(max-width : 425px){
+.favorites-box{
+  margin-top: 7px;
+}
+.Devices-card {
+  height: 110px;
+  width: 30%;
+  border-radius: 7px;
+  padding: 10px 5px 5px 5px;
+}
+.bookmark{
+  top: 5px;
+  right: 5px;
+  font-size: 7px;
+}
+.Devices-image {
+  width: 100%;
+  height: 50px;
+  margin-top: 2px;
+  margin-bottom: 5px;
+}
+.title-Devices{
+  font-size: 4px;
+  margin-bottom: 0px;
+}
+.price {
+  font-size: 4px;
+}
+.box-btn{
+  margin-top: 3px;
+}
+.Devices-btn {
+  width: 90%;
+  height: 11px;
+  border-radius: 7px;
+  font-size: 4px;
+  padding: 0 5px;
+}
+
+.favorites-pagination {
+    gap: 7px;
+    margin: 15px 0 10px 0;
+}
+#favoritesPageNumbers {
+    gap: 3px;
+}
+.favorites-pagination .page-number {
+    width: 15px;
+    height: 15px;
+    font-size: 6px;
+}
+.favorites-pagination .pagination-dots {
+    font-size: 6px;
+    padding: 0 2px;
+}
+.favorites-pagination .pagination-btn {
+    width: 15px;
+    height: 15px;
+    font-size: 6px;
+}
+
+.Identification{
+    gap: 10px;
+    margin-top: 20px;
+}
+.Identification-phone{
+    gap: 10px;
+    margin-top: 20px;
+}
+.Identification-location{
+    gap: 10px;
+    margin-top: 20px
+}
+.input-box{
+    gap: 10px;
+}
+.input-box label{
+    font-size: 10px;
+}
+.input-box input{
+    width: 100%;
+    height: 30px;
+    border-radius: 7px;
+    padding: 10px;
+    box-shadow: 0 1px 12px var(--black-color);
+    font-size: 5px;
+}
+.input-box input::placeholder{
+    font-size:6px;
+}
+.Identification + .Order-user-title {
+    margin-top: 20px;
+}
+.save-btn-box{
+    margin-top: 20px;
+}
+.save-btn{
+    width: 80px;
+    height: 25px;
+    font-size: 7px;
+    border-radius: 7px;
+    padding: 10px;
+}
+}
+
+@media(max-width : 420px){
+.user{
+    gap: 5px;
+}
+.dashbord-user{
+   width: 35%;
+   padding: 10px;
+   border-radius: 7px;
+   gap: 15px;
+}
+.dashbord-box{
+    gap: 5px;
+}
+.dashbord-box i{
+    font-size: 9px;
+}
+.dashbord-box span{
+    font-size: 7px;
+}
+.style{
+    padding: 8px 5px;
+    border-radius: 7px;
+}
+
+.name{
+    padding: 10px;
+    border-radius: 7px;
+}
+.name i , 
+.name span{
+    color: var(--white-color);
+}
+.exit i , 
+.exit span{
+    color: var(--red-color);
+}
+
+.Order-user ,
+.favorites-user ,
+.seting-user{
+    width: 65%;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+/* استایل صفحه سفارشات داشبورد */
+.Order-user-title{
+    gap: 5px;
+}
+.Order-user-title span{
+    font-size: 11px;
+}
+.Order-user-title p{
+    font-size: 7px;
+}
+.Order-status{
+    width: 96%;
+    margin: 15px 2%;
+    padding: 5px 7px;
+    border-radius: 7px;
+}
+.Order-status p{
+    font-size: 6px;
+}
+
+.box-order{
+    gap: 10px;
+}
+.info-order{
+    width: 98%;
+    margin: 0 1%;
+    padding: 5px;
+    border-radius: 7px;
+}
+.info-order-img{
+    gap: 3px;
+}
+.info-order-img button{
+    font-size: 12px;
+    height: 12px;
+    width: 12px;
+}
+.info-order-img img{
+    width: 35px;
+    height: 35px;
+    border-radius: 7px;
+}
+.info-order-text{
+    gap: 4px;
+}
+.info-order-text span{
+    font-size: 5px;
+}
+.pagination {
+    gap: 8px;
+    margin: 15px 0;
+}
+.page-numbers {
+    gap: 5px;
+}
+.page-number {
+    width: 15px;
+    height: 15px;
+    font-size: 6px;
+}
+.pagination-dots {
+    font-size: 8px;
+}
+.pagination-btn {
+    width: 15px;
+    height: 15px;
+    font-size: 8px;
+}
+
+/*  مودال جزئیات */
+.order-modal-overlay {
+    padding: 16px;
+}
+.order-modal-overlay .order-card-modal {
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.order-modal-overlay.is-open .order-card-modal {
+    gap: 0px;
+}
+.order-modal-close {
+    top: 10px;
+    left: 10px;
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+}
+
+/* استایل پنجره مودال */
+.order-card-modal {
+    padding: 15px 40px;
+}
+/* اطلاعات سفارش */
+
+.order-info-modal {
+    width: 80%;
+    align-items: center;
+}
+
+/* عکس ها */
+.details-img{
+    width: 80%;
+    border-radius: 8px;
+    padding: 20px 10px;
+}
+.details-img .main-img{
+    width: 150px;
+    border-radius: 10px;
+}
+/* استایل پنجره مودال */
+
+}
+
+@media (max-width: 360px){
+.input-box input {
+    font-size: 5px;
+}
+}

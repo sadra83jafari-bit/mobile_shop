@@ -1,0 +1,2300 @@
+:root{
+    --white-color : #FFF;
+    --black-color : #000;
+    --Brown-color : #ac7f5e;
+    --red-color : #fa131b;
+    --secendery-color : #686868;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* شروع سکشن ادرس */
+.breadcrumb{
+    display: flex;
+    align-items: center;
+    width: 85%;
+    display: flex;
+    gap: 15px;
+    margin: 0px 7.5% 20px 7.5%;
+}
+.breadcrumb-link{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--black-color);
+}
+.breadcrumb-link:hover{
+    color: var(--red-color);
+}
+.breadcrumb-link:last-child:hover{
+    color: var(--black-color);
+}
+.breadcrumb-text{
+    font-weight: bold;
+    font-size: 20px;
+}
+/*  پایان سکشن ادرس */
+
+/* شروع سکشن جزییات محصول */
+.product-details{
+    width: 90%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    padding: 20px 15px;
+    margin: 0 5%;
+    align-items: center;
+}
+.details-img{
+    width: 30%;
+    border: 1px solid var(--black-color);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 10px;
+    box-sizing: border-box;
+    box-shadow: 0px 5px 10px var(--black-color);
+}
+.details-img .main-img{
+    width: 275px;
+    height: auto;
+    border-radius: 10px;
+}
+.imgs{
+    display: flex;
+    flex-direction: row;
+    align-items: center;    
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 30px;
+    box-sizing: border-box;
+}
+.imgs img{
+    width: 80px;
+    height: auto;
+    border-radius: 10px;
+}
+.imgs button{ 
+    width: 30px; 
+    height: 30px; 
+    padding: 0; 
+    cursor: pointer;
+    background: var(--white-color);
+    border: none;
+    border-radius: 50%;
+    box-shadow: 0px 3px 10px var(--black-color);
+} 
+.imgs button:active{
+    transform: translateY(-2px);
+}
+.imgs-window { 
+    flex: 1; 
+    min-width: 0; 
+    overflow: hidden; 
+} 
+.imgs-track { 
+    display: flex; 
+    flex-direction: row; 
+    gap: 5px; transition: 
+    transform 0.4s ease; 
+} 
+.imgs-track img { 
+    flex: 0 0 calc((100% - 10px) / 3); 
+    width: calc((100% - 10px) / 3); 
+    height: auto; 
+    box-sizing: border-box; 
+    border-radius: 10px; 
+    cursor: pointer; 
+}
+/* بخش تصاویر */
+.details-text{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.Inventory-Status{
+    font-size: 20px;
+    font-weight: bold;
+    color: green;
+}
+.name-product{
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 1.3;
+}
+.box-Rating{
+    display: flex;
+    gap: 15px;
+}
+.icon-Rating{
+    font-size: 20px;
+    color: yellow;
+}
+.Rating ,
+.Comments{
+    font-size: 20px;
+    font-weight: bold;
+}
+.Comments{
+    color: var(--secendery-color);
+}
+.Color-Options{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.Color-Options span{
+    font-size: 20px;
+    font-weight: bold;
+}
+.colors{
+   display: flex;
+   gap: 15px;
+}
+.colors button{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--black-color);
+    padding: 2px;
+    transition: all 0.5s ease;
+}
+#red{
+    background-color: red;
+}
+#blue{
+    background-color: blue;
+}
+#black{
+    background-color: black;
+}
+#white{
+    background-color: white;
+}
+#green{
+    background-color: green;
+}
+#red:hover{
+    box-shadow: 0 10px 20px red;
+    transform: scale(1.05);
+}
+#blue:hover{
+    box-shadow: 0 10px 20px blue;
+    transform: scale(1.05);
+}
+#black:hover{
+    box-shadow: 0 10px 20px black;
+    transform: scale(1.05);
+}
+#white:hover{
+    transform: scale(1.05);
+}
+#green:hover{
+    box-shadow: 0 10px 20px green;
+    transform: scale(1.05);
+}
+.ssd-options{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.ssd-options span{
+    font-size: 20px;
+    font-weight: bold;
+}
+.ssd{
+   display: flex;
+   gap: 25px;
+}
+.ssd button{
+    width: 110px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--white-color);
+    box-shadow: 0 5px 10px var(--black-color);
+    transition: all 0.5s ease;
+    direction: ltr;
+}
+.ssd button:hover{
+    transform: scale(1.05);
+}
+.Price-mobail span{
+    font-size: 25px;
+    font-weight: bold;
+}
+.Buy-btn{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+.Buy-btn button{
+    width: 220px;
+    height: 50px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px var(--black-color);
+}
+.Qty-btn{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    background-color: var(--white-color);
+    font-size: 25px;
+    font-weight: bold;
+}
+.Qty-btn i{
+   font-size: 30px;
+   transition: all 0.5s ease;
+}
+.Qty-btn i:hover{
+    color: var(--red-color);
+    transform: scale(1.1);
+}
+.Qty-btn i:active{
+    transform: translateY(-3px);
+}
+.Add-btn{
+    background-color: var(--red-color);
+    color: var(--white-color);
+    font-size: 20px;
+    font-weight: bold;
+     transition: all 0.5s ease;
+}
+.Add-btn:hover{
+   transform: scale(1.1);
+}
+.Add-btn:active{
+    transform: translateY(-3px);
+}
+/* پایان سکشن بخش کارت محصول */
+
+/* شروع بخش لینک مشخصات و توضیحات */
+.Tabs{
+    display: flex;
+    width: 90%;
+    margin: 50px 5%;
+    flex-direction: row;
+    gap: 35px;
+    border-bottom: 1px solid var(--Brown-color);
+    padding:  0px 15px 15px 20px;
+}
+.link-tab{
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#description{
+    color: var(--red-color);
+}
+
+.hiaden{
+    display: none;
+}
+.Tabs-text{
+    width: 90%;
+    margin: 50px 5%;
+    padding: 0 10px;
+}
+.Reviews-box{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.Tabs-text span{
+    font-size: 25px;
+    font-weight: bold;
+}
+.Introduction{
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--secendery-color);
+    line-height: 1.2;
+    margin-top: 10px;
+}
+.Introduction-info{
+   font-size: 20px;
+    font-weight: bold;
+    color: var(--secendery-color);
+    line-height: 1.2;
+    margin-top: 10px; 
+}
+
+.CustomerReviews-box{
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  box-shadow: 0 5px 10px var(--black-color);
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+  gap: 10px;
+}
+.CustomerReviews-card{
+  display: flex;
+  flex-direction: row;
+  width: 95%;
+  margin: 10px 2.5%;
+  gap: 30px
+}
+.user-box{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+.user-i{
+  color: var(--black-color);
+  background-color:rgb(209, 209, 209);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 35px;
+  padding: 12px;
+}
+.CustomerReviews-text{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.user-name{
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--black-color);
+}
+.user-data{
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--secendery-color);
+}
+.Reviews-user{
+  display: flex;
+  flex-direction: column;
+  padding: 20px 10px 20px 100px;
+  gap: 15px;
+}
+.stars-box{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.stars-box i{
+   color: yellow;
+   font-size: 22px;
+}
+.user-Message{
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--secendery-color);
+  line-height: 1.5;
+}
+
+.send-Reviews{
+  display: flex;
+  flex-direction: column;
+  border-radius: 15px;
+  box-shadow:  0 15px 10px -10px var(--black-color);
+  width: 100%;
+  height: auto;
+  margin-top: 40px;
+  gap: 10px;
+  padding: 20px;
+}
+.send-icon{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin-top: 25px;
+  align-items: center;
+}
+.send-icon i{
+  color: var(--black-color);
+  font-size: 35px;
+
+}
+.send-icon span{
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--black-color);
+}
+.help-text{
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--secendery-color);
+}
+.user-star{
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  align-items: center;
+}
+.user-star p{
+  color: var(--black-color);
+  font-size: 25px;
+}
+.user-star i{
+  color: var(--red-color);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.text-Reviews-user{
+  width: 90%;
+  margin: 5px 5%;
+  height: 70px;
+  border-radius: 10px;
+  background-color: rgb(205, 205, 205);
+  padding-right: 30px;
+}
+.text-Reviews-user::placeholder{
+  font-size: 12px;
+  font-weight: bold;
+  color: var(--black-color);
+}
+.box-btn-Reviews{
+  width: 100%;
+  text-align: end;
+  padding-left: 15px;
+}
+.btn-Reviews{
+  background-color: var(--red-color);
+  color: var(--white-color);
+  width: 100px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  position: relative;
+  left: 50px;
+  transition: all 0.5s ease;
+}
+.btn-Reviews:hover{
+  box-shadow: 0 5px 10px var(--red-color);
+  transform: scale(1.1);
+}
+.btn-Reviews:active{
+  transform: translateY(-3px);
+}
+/* پایان بخش لینک مشخصات و توضیحات */
+
+ .Devices{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 30px;
+    background-color: var(--white-color);
+    padding: 30px 80px;
+    border-radius: 10px;
+
+    animation-name: categories ;
+    animation-duration: 3s;
+}
+.Devices-title{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.Devices-title h2{
+  font-size: 30px;
+  font-weight: bold;
+}
+.Devices-all{
+  background-color: var(--white-color);
+  border: none;
+  font-size: x-large;
+  font-weight: bold;
+  padding: 5px 20px 5px 20px;
+  border-radius: 5px;
+}
+.Devices-all:hover{
+  border-bottom: 2px solid var(--red-color);
+}
+.Devices-all:active{
+  transform: translateY(-1px); 
+   box-shadow: 0 5px 10px rgba(255, 0, 0, 0.5);
+}
+.Devices-cards{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  width: 100%;
+  transition: transform 0.5s ease;
+}
+.box-Devices{
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.Devices-card {
+  width: calc((100% - 60px)/4);
+  height: 440px;
+  background: var(--white-color);
+  border-radius: 35px;
+  position: relative;
+  padding: 30px 20px;
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.8);
+  flex: 0 0 calc((100% - 60px) / 4);
+}
+.bookmark {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+.bookmark:hover{
+    color: var(--red-color);
+}
+.Devices-image {
+  width: 100%;
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+.Devices-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  object-fit: contain;
+  object-position: center; 
+}
+.button-box{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 30px;
+}
+.next-button {
+  width: 75px;
+  height: 75px;
+  background: var(--white-color);
+  border: none;
+  border-radius: 12px;
+  font-size: 70px;
+  font-weight: 200;
+  cursor: pointer;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 1);
+}
+.back-button{
+  width: 75px;
+  height: 75px;
+  background: var(--white-color);
+  border: none;
+  border-radius: 12px;
+  font-size: 70px;
+  font-weight: 200;
+  cursor: pointer;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 1);
+
+}
+.next-button:active{
+  transform: translateY(-1px); 
+   box-shadow: 0 5px 10px rgba(0, 0, 0, .2);
+}
+.back-button:active{
+  transform: translateY(-1px); 
+   box-shadow: 0 5px 10px rgba(0, 0, 0, .2);
+}
+.back-button i{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+}
+.next-button i{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+}
+.Devices-info {
+  text-align: start;
+  direction: rtl;
+  text-align: center;
+}
+.title-Devices{
+  font-size: 17px;
+  line-height: 1.7;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+.price-Devices {
+  direction: rtl;
+  display: inline-block;
+  align-items: center;
+  margin-top: 12px;
+  gap: 8px;
+}
+.price {
+  font-size: 17px;
+  font-weight: bold;
+  color:var(--black-color);
+}
+.box-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+}
+.Devices-btn {
+  display: block;
+  width: 90%;
+  height: 50px;
+  border: none;
+  border-radius: 20px;
+  background: var(--red-color);
+  color: var(--white-color);
+  font-size: 20px;
+  font-weight: bold;
+  padding: 0 30px 0 30px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+.Devices-btn:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.8);
+} 
+/* پایان همه محصولات */
+
+/* پیام دریافتی سیو کردن پست */
+#favorite-message {  
+    position: fixed;  
+    top: 25px;  
+    right: 50%;  
+    transform: translateX(50%) translateY(-20px);  
+    display: flex;  
+    align-items: center;  
+    gap: 10px;  
+    max-width: calc(100% - 30px);  
+    padding: 15px 22px;  
+    background-color: #ffffff;  
+    color: #333333;  
+    border: 1px solid #198754;  
+    border-bottom: 4px solid #198754;  
+    border-radius: 10px;  
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);  
+    font-size: 14px;  
+    line-height: 1.8;  
+    text-align: right;  
+    opacity: 0;  
+    visibility: hidden;  
+    pointer-events: none;  
+    transition: 0.3s ease;  
+    z-index: 9999;  
+}  
+#favorite-message .success-check {  
+    display: flex;  
+    align-items: center;  
+    justify-content: center;  
+    flex-shrink: 0;  
+    width: 25px;  
+    height: 25px;  
+    background-color: #198754;  
+    color: #ffffff;  
+    border-radius: 50%;  
+    font-size: 16px;  
+    font-weight: bold;  
+}    
+#favorite-message.show {  
+    opacity: 1;  
+    visibility: visible;  
+    transform: translateX(50%) translateY(0);  
+}
+
+#favorite-message-remove{
+   position: fixed;  
+    top: 25px;  
+    right: 50%;  
+    transform: translateX(50%) translateY(-20px);  
+    display: flex;  
+    align-items: center;  
+    gap: 10px;  
+    max-width: calc(100% - 30px);  
+    padding: 15px 22px;  
+    background-color: #ffffff;  
+    color: #333333;  
+    border: 1px solid #ff0000;  
+    border-bottom: 4px solid #f84a4a;  
+    border-radius: 10px;  
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);  
+    font-size: 14px;  
+    line-height: 1.8;  
+    text-align: right;  
+    opacity: 0;  
+    visibility: hidden;  
+    pointer-events: none;  
+    transition: 0.3s ease;  
+    z-index: 9999;  
+}
+#favorite-message-remove .success-check {  
+    display: flex;  
+    align-items: center;  
+    justify-content: center;  
+    flex-shrink: 0;  
+    width: 25px;  
+    height: 25px;  
+    background-color: #f10a0a;  
+    color: #ffffff;  
+    border-radius: 50%;  
+    font-size: 16px;  
+    font-weight: bold;  
+}    
+#favorite-message-remove.show {  
+    opacity: 1;  
+    visibility: visible;  
+    transform: translateX(50%) translateY(0);  
+}
+
+
+.colors button.selected { 
+  outline: 2px solid black; 
+  outline-offset: 4px; 
+} 
+.ssd button.selected { 
+  outline: 2px solid black; 
+  outline-offset: 4px; 
+}
+
+.error-message{ 
+  display: block; 
+  color: var(--red-color); 
+  font-size: 13px; 
+  margin-top: 5px; 
+  font-weight: bold;
+} 
+.error-message:empty { 
+  display: none; 
+}
+
+#cart-message {
+  position: fixed;
+  top: 25px;
+  right: 50%;
+  transform: translateX(50%);
+  background: white;
+  color: #198754;
+  border: 1px solid #198754;
+  border-bottom: 4px solid #198754;
+  border-radius: 10px;
+  padding: 15px 20px;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+}
+
+#cart-message.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+#cart-message span {
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+@media(max-width : 1400px){
+  .product-details{
+    width: 90%;
+    gap: 35px;
+    padding: 20px 15px;
+    margin: 0 5%;
+}
+.details-img{
+    width: 35%;
+    border-radius: 10px;
+    padding: 40px 10px;
+}
+.details-img .main-img{
+    width: 255px;
+}
+.imgs{ 
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    margin-top: 30px;
+}
+.imgs img{
+    width: 70px;
+}
+.imgs button{ 
+    width: 30px; 
+    height: 30px; 
+} 
+/* بخش تصاویر */
+.details-text{
+    width: 65%;
+    gap: 20px;
+}
+.Inventory-Status{
+    font-size: 17px;
+}
+.name-product{
+    font-size: 22px;
+    line-height: 1.2;
+}
+.box-Rating{
+    gap: 13px;
+}
+.icon-Rating{
+    font-size: 17px;
+}
+.Rating ,
+.Comments{
+    font-size: 17px;
+}
+.Color-Options{
+    gap: 13px;
+}
+.Color-Options span{
+    font-size: 17px;
+}
+.colors{
+   gap: 13px;
+}
+.colors button{
+    width: 37px;
+    height: 37px;
+}
+.ssd-options{
+    gap: 13px;
+}
+.ssd-options span{
+    font-size: 17px;
+}
+.ssd{
+   gap: 20px;
+}
+.ssd button{
+    width: 100px;
+    height: 30px;
+    font-size: 13px;
+}
+.Price-mobail span{
+    font-size: 22px;
+}
+.Buy-btn{
+    gap: 20px;
+}
+.Buy-btn button{
+    width: 200px;
+    height: 40px;
+}
+.Qty-btn{
+    gap: 35px;
+    font-size: 22px;
+}
+.Qty-btn i{
+   font-size: 27px;
+}
+.Add-btn{
+    font-size: 17px;
+}
+
+.CustomerReviews-box{
+  border-radius: 15px;
+  margin-top: 17px;
+  gap: 10px;
+}
+.CustomerReviews-card{
+  width: 95%;
+  margin: 10px 2.5%;
+  gap: 20px
+}
+.user-box{
+  gap: 13px;
+}
+.user-i{
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  font-size: 30px;
+  padding: 12px;
+}
+.CustomerReviews-text{
+  gap: 10px;
+}
+.user-name{
+  font-size: 18px;
+}
+.user-data{
+  font-size: 18px;
+}
+.Reviews-user{
+  padding: 20px 10px 20px 90px;
+  gap: 15px;
+}
+.stars-box{
+  gap: 8px;
+}
+.stars-box i{
+   font-size: 20px;
+}
+.user-Message{
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.send-Reviews{
+  border-radius: 15px;
+  margin-top: 40px;
+  gap: 10px;
+  padding: 20px;
+}
+.send-icon{
+  gap: 20px;
+  margin-top: 23px;
+}
+.send-icon i{
+  font-size: 32px;
+
+}
+.send-icon span{
+  font-size: 22px;
+}
+.help-text{
+  font-size: 18px;
+}
+.user-star{
+  gap: 13px;
+}
+.user-star p{
+  font-size: 23px;
+}
+.user-star i{
+  font-size: 18px;
+}
+
+.text-Reviews-user{
+  width: 90%;
+  margin: 5px 5%;
+  height: 70px;
+  padding-right: 30px;
+}
+.text-Reviews-user::placeholder{
+  font-size: 14px;
+}
+.box-btn-Reviews{
+  width: 100%;
+  padding-left: 15px;
+}
+.btn-Reviews{
+  width: 120px;
+  height: 50px;
+  padding: 10px;
+  border-radius: 10px;
+  left: 50px;
+  font-size: 20px;
+}
+}
+
+@media(max-width : 1280px){
+.Devices{
+    gap: 20px;
+    margin-bottom: 10px;
+    padding: 25px 70px;
+}
+.Devices-title h2{
+  font-size: large;
+}
+.Devices-all{
+  font-size: large;
+}
+.Devices-cards{
+  gap: 15px;
+}
+.box-Devices{
+    padding-top: 13px;
+    padding-bottom: 13px;
+    gap: 8px;
+}
+.Devices-card {
+  height: 400px;
+  padding: 25px 15px;
+}
+.bookmark {
+  top: 10px;
+  right: 20px;
+  font-size: 20px;
+}
+.Devices-image {
+  height: 210px;
+  margin-top: 6px;
+  margin-bottom: 20px;
+}
+.button-box{
+  gap: 20px;
+}
+.next-button {
+  width: 65px;
+  height: 65px;
+  font-size: 65px;
+  font-weight: bold;
+}
+.back-button{
+  width: 65px;
+  height: 65px;
+  font-size: 65px;
+  font-weight: bold;
+}
+.back-button i{
+  font-size: 40px;
+}
+.next-button i{
+  font-size: 40px;
+}
+.title-Devices{
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+.price-Devices {
+  margin-top: 10px;
+  gap: 6px;
+}
+.price {
+  font-size: 15px;
+}
+.box-btn{
+    margin-top: 12px;
+}
+.Devices-btn {
+  height: 40px;
+  border-radius: 20px;
+  font-size: 15px;
+  padding: 0 25px 0 25px;
+}
+}
+
+@media(max-width : 1150px){
+.product-details{
+    width: 90%;
+    gap: 35px;
+    padding: 20px 10px;
+    margin: 0 5%;
+}
+.details-img{
+    width: 35%;
+    border-radius: 10px;
+    padding: 30px 10px;
+}
+.details-img .main-img{
+    width: 230px;
+}
+.imgs{ 
+    gap: 5px;
+    width: 100%;
+    padding: 7px;
+    margin-top: 30px;
+}
+.imgs img{
+    width: 60px;
+}
+.imgs button{ 
+    width: 25px; 
+    height: 25px; 
+} 
+/* بخش تصاویر */
+.details-text{
+    width: 65%;
+    gap: 20px;
+}
+.Inventory-Status{
+    font-size: 15px;
+}
+.name-product{
+    font-size: 22px;
+    line-height: 1.2;
+}
+.box-Rating{
+    gap: 10px;
+}
+.icon-Rating{
+    font-size: 15px;
+}
+.Rating ,
+.Comments{
+    font-size: 15px;
+}
+.Color-Options{
+    gap: 11px;
+}
+.Color-Options span{
+    font-size: 15px;
+}
+.colors{
+   gap: 11px;
+}
+.colors button{
+    width: 32px;
+    height: 32px;
+}
+.ssd-options{
+    gap: 11px;
+}
+.ssd-options span{
+    font-size: 15px;
+}
+.ssd{
+   gap: 20px;
+}
+.ssd button{
+    width: 90px;
+    height: 25px;
+    font-size: 11px;
+}
+.Price-mobail span{
+    font-size: 20px;
+}
+.Buy-btn{
+    gap: 25px;
+}
+.Buy-btn button{
+    width: 170px;
+    height: 40px;
+}
+.Qty-btn{
+    gap: 30px;
+    font-size: 20px;
+}
+.Qty-btn i{
+   font-size: 25px;
+}
+.Add-btn{
+    font-size: 15px;
+}
+
+.Reviews-user{
+  padding: 20px 10px 20px 60px;
+  gap: 15px;
+}
+.stars-box{
+  gap: 8px;
+}
+.stars-box i{
+   font-size: 17px;
+}
+.user-Message{
+  font-size: 15px;
+  line-height: 1.3;
+}
+}
+
+@media(max-width : 1030px){
+
+.Tabs{
+    margin: 30px 5%;
+    gap: 35px;
+}
+.link-tab{
+    font-size: 20px;
+}
+
+.Tabs-text span{
+    font-size: 20px;
+}
+
+.Devices{
+    gap: 15px;
+    margin-bottom: 30px;
+    padding: 20px 60px;
+}
+.Devices-title h2{
+  font-size: 15px;
+}
+.Devices-all{
+  font-size: 15px;
+}
+.Devices-cards{
+  gap: 10px;
+}
+.Devices-info{
+  display: flex;
+  flex-direction: column;
+}
+.box-Devices{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    gap: 5px;
+}
+.Devices-card {
+  height: 250px;
+  padding: 20px 10px;
+}
+.bookmark {
+  top: 8px;
+  right: 15px;
+  font-size: 15px;
+}
+.Devices-image {
+  height: 120px;
+  margin-top: 4px;
+  margin-bottom: 10px;
+}
+.button-box{
+  gap: 10px;
+}
+.next-button {
+  width: 40px;
+  height: 40px;
+}
+.back-button{
+  width: 40px;
+  height: 40px;
+  font-weight: bold;
+}
+.back-button i{
+  font-size: 25px;
+}
+.next-button i{
+  font-size: 25px;
+}
+.title-Devices{
+  font-size: 10px;
+  line-height: 1.1;
+  margin-bottom: 0px;
+}
+.price-Devices {
+  margin-top: 5px;
+  gap: 5px;
+}
+.price {
+  font-size: 12px;
+  color: var(--secendery-color);
+}
+.box-btn{
+    margin-top: 5px;
+}
+.Devices-btn {
+  height: 25px;
+  font-size: 8px;
+  padding: 0 15px 0 15px;
+}
+}
+
+@media(max-width : 1010px){
+.breadcrumb{
+    gap: 10px;
+}
+.breadcrumb-link{
+    font-size: 16px;
+}
+.breadcrumb-text{
+    font-size: 16px;
+}
+}
+
+@media(max-width : 950px){
+  .product-details{
+    width: 95%;
+    gap: 40px;
+    padding: 10px 10px;
+    margin: 0 2.5%;
+}
+.details-img{
+    width: 40%;
+    border-radius: 10px;
+    padding: 25px 5px;
+}
+.details-img .main-img{
+    width: 200px;
+}
+.imgs{ 
+    gap: 5px;
+    width: 100%;
+    padding: 5px;
+    margin-top: 25px;
+}
+.imgs img{
+    width: 40px;
+}
+.imgs button{ 
+    width: 20px; 
+    height: 20px; 
+} 
+/* بخش تصاویر */
+.details-text{
+    width: 60%;
+    gap: 20px;
+}
+.Inventory-Status{
+    font-size: 13px;
+}
+.name-product{
+    font-size: 17px;
+    line-height: 1.2;
+}
+.box-Rating{
+    gap: 10px;
+}
+.icon-Rating{
+    font-size: 13px;
+}
+.Rating ,
+.Comments{
+    font-size: 13px;
+}
+.Color-Options{
+    gap: 10px;
+}
+.Color-Options span{
+    font-size: 13px;
+}
+.colors{
+   gap: 10px;
+}
+.colors button{
+    width: 30px;
+    height: 30px;
+}
+.ssd-options{
+    gap: 10px;
+}
+.ssd-options span{
+    font-size: 13px;
+}
+.ssd{
+   gap: 25px;
+}
+.ssd button{
+    width: 90px;
+    height: 25px;
+    font-size: 11px;
+}
+.Price-mobail span{
+    font-size: 17px;
+}
+.Buy-btn{
+    gap: 20px;
+}
+.Buy-btn button{
+    width: 160px;
+    height: 35px;
+}
+.Qty-btn{
+    gap: 30px;
+    font-size: 18px;
+}
+.Qty-btn i{
+   font-size: 22px;
+}
+.Add-btn{
+    font-size: 13px;
+}
+
+.CustomerReviews-box{
+  border-radius: 15px;
+  margin-top: 15px;
+  gap: 10px;
+}
+.CustomerReviews-card{
+  width: 95%;
+  margin: 10px 2.5%;
+  gap: 15px
+}
+.user-box{
+  gap: 10px;
+}
+.user-i{
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 25px;
+  padding: 10px;
+}
+.CustomerReviews-text{
+  gap: 8px;
+}
+.user-name{
+  font-size: 17px;
+}
+.user-data{
+  font-size: 15px;
+}
+.Reviews-user{
+  padding: 5px 10px 5px 50px;
+  gap: 15px;
+}
+.stars-box{
+  gap: 8px;
+}
+.stars-box i{
+   font-size: 15px;
+}
+.user-Message{
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.send-Reviews{
+  border-radius: 15px;
+  margin-top: 30px;
+  gap: 10px;
+  padding: 15px;
+}
+.send-icon{
+  gap: 20px;
+  margin-top: 20px;
+}
+.send-icon i{
+  font-size: 27px;
+
+}
+.send-icon span{
+  font-size: 20px;
+}
+.help-text{
+  font-size: 15px;
+}
+.user-star{
+  gap: 10px;
+}
+.user-star p{
+  font-size: 18px;
+}
+.user-star i{
+  font-size: 16px;
+}
+
+.text-Reviews-user{
+  width: 90%;
+  margin: 5px 5%;
+  height: 50px;
+  padding-right: 35px;
+}
+.text-Reviews-user::placeholder{
+  font-size: 14px;
+}
+.box-btn-Reviews{
+  width: 100%;
+  padding-left: 0px;
+}
+.btn-Reviews{
+  width: 110px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 10px;
+  left: 50px;
+  font-size: 15px;
+}
+}
+
+@media(max-width : 800px){
+
+.Devices{
+    gap: 10px;
+    margin-bottom: 35px;
+    padding: 15px 30px;
+}
+.Devices-title h2{
+  font-size: 18px;
+}
+.Devices-all{
+  font-size: large;
+  padding: 5px 15px 5px 15px;
+}
+.Devices-cards{
+  gap: 15px;
+}
+.box-Devices{
+    padding-top: 15px;
+    padding-bottom: 15px;
+    gap: 8px;
+}
+.Devices-card {
+  height: 210px;
+  border-radius: 8px;
+  padding: 10px 10px;
+}
+.bookmark {
+  top: 6px;
+  right: 3px;
+  font-size: 11px;
+}
+.Devices-image {
+  height: 110px;
+  margin-top: 0px;
+  margin-bottom: 8px;
+}
+.Devices-image img {
+  margin-top: 8px; 
+}
+.button-box{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 30px;
+}
+.next-button {
+  width: 35px;
+  height: 35px;
+}
+.back-button{
+  width: 35px;
+  height: 35px;
+}
+.back-button i{
+  font-size: 25px;
+}
+.next-button i{
+  font-size: 25px;
+}
+.title-Devices{
+  margin-top: 5px;
+  font-size: 7px;
+  line-height: 1.2;
+  margin-bottom: 0px;
+}
+.price-Devices {
+  margin-top: 3px;
+  gap: 8px;
+}
+.price {
+  font-size: 7px;
+}
+.box-btn{
+    margin-top: 8px;
+}
+.Devices-btn {
+  height: 20px;
+  border-radius: 10px;
+  font-size: 10px;
+  padding: 0 10px 0 10px;
+}
+}
+
+@media(max-width : 835px){
+
+.breadcrumb-link{
+    font-size: 13px;
+}
+.breadcrumb-text{
+    font-size: 13px;
+}
+}
+
+@media(max-width : 680px){
+.product-details{
+    width: 98%;
+    gap: 20px;
+    padding: 10px 10px;
+    margin: 0 1%;
+}
+.details-img{
+    width: 50%;
+    border-radius: 10px;
+    padding: 20px 5px;
+}
+.details-img .main-img{
+    width: 170px;
+}
+.imgs{ 
+    gap: 5px;
+    width: 100%;
+    padding: 5px;
+    margin-top: 20px;
+}
+.imgs img{
+    width: 25px;
+}
+.imgs button{ 
+    width: 20px; 
+    height: 20px; 
+} 
+/* بخش تصاویر */
+.details-text{
+    width: 50%;
+    gap: 15px;
+}
+.Inventory-Status{
+    font-size: 12px;
+}
+.name-product{
+    font-size: 15px;
+    line-height: 1.2;
+}
+.box-Rating{
+    gap: 10px;
+}
+.icon-Rating{
+    font-size: 11px;
+}
+.Rating ,
+.Comments{
+    font-size: 11px;
+}
+.Color-Options{
+    gap: 10px;
+}
+.Color-Options span{
+    font-size: 11px;
+}
+.colors{
+   gap: 10px;
+}
+.colors button{
+    width: 25px;
+    height: 25px;
+}
+.ssd-options{
+    gap: 10px;
+}
+.ssd-options span{
+    font-size: 11px;
+}
+.ssd{
+   gap: 15px;
+}
+.ssd button{
+    width: 90px;
+    height: 25px;
+    font-size: 11px;
+}
+.Price-mobail span{
+    font-size: 15px;
+}
+.Buy-btn{
+    gap: 15px;
+}
+.Buy-btn button{
+    width: 110px;
+    height: 30px;
+}
+.Qty-btn{
+    gap: 13px;
+    font-size: 12px;
+}
+.Qty-btn i{
+   font-size: 17px;
+}
+.Add-btn{
+    font-size: 10px;
+}
+
+.CustomerReviews-box{
+  border-radius: 15px;
+  margin-top: 15px;
+  gap: 10px;
+}
+.CustomerReviews-card{
+  width: 98%;
+  margin: 10px 1%;
+  gap: 15px
+}
+.user-box{
+  gap: 10px;
+}
+.user-i{
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  font-size: 20px;
+  padding: 8px;
+}
+.CustomerReviews-text{
+  gap: 7px;
+}
+.user-name{
+  font-size: 12px;
+}
+.user-data{
+  font-size: 12px;
+}
+.Reviews-user{
+  padding: 5px 10px 5px 10px;
+  gap: 15px;
+}
+.stars-box{
+  gap: 5px;
+}
+.stars-box i{
+   font-size: 10px;
+}
+.user-Message{
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.send-Reviews{
+  border-radius: 15px;
+  margin-top: 20px;
+  gap: 10px;
+  padding: 10px;
+}
+.send-icon{
+  gap: 15px;
+  margin-top: 10px;
+}
+.send-icon i{
+  font-size: 20px;
+
+}
+.send-icon span{
+  font-size: 15px;
+}
+.help-text{
+  font-size: 12px;
+}
+.user-star{
+  gap: 5px;
+}
+.user-star p{
+  font-size: 15px;
+  font-weight: bold;
+}
+.user-star i{
+  font-size: 13px;
+}
+
+.text-Reviews-user{
+  width: 80%;
+  margin: 5px 10%;
+  height: 40px;
+  padding-right: 25px;
+}
+.text-Reviews-user::placeholder{
+  font-size: 10px;
+}
+.box-btn-Reviews{
+  width: 100%;
+  padding-left: 0px;
+}
+.btn-Reviews{
+  width: 95px;
+  height: 25px;
+  padding: 0px;
+  border-radius: 10px;
+  left: 50px;
+  font-size: 13px;
+}
+}
+
+@media(max-width: 600px){
+.Tabs{
+    margin: 20px 5%;
+    gap: 30px;
+}
+.link-tab{
+    font-size: 16px;
+}
+
+.Tabs-text {
+    margin: 30px 5%;
+}
+.Tabs-text span{
+    font-size: 16px;
+}
+    
+.Devices{
+  margin-top: 20px;
+  margin-bottom: 25px;
+  padding: 15px 20px;
+}
+.Devices-title h2{
+  font-size: 15px;
+}
+.Devices-all{
+  font-size: 15px;
+  padding: 5px 15px 5px 15px;
+}
+.Devices-cards{
+  gap: 10px;
+}
+.box-Devices{
+  padding-top: 10px;
+  padding-bottom: 10px;
+  gap: 8px;
+}
+.Devices-card {
+  flex: 0 0 calc((100% - 20px) / 3);
+  width: 100%;
+  height: 165px;
+  border-radius: 5px;
+  padding: 7px 5px;
+}
+.bookmark {
+  top: 3px;
+  right: 3px;
+  font-size: 8px;
+}
+.Devices-image {
+  height: 90px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+}
+.Devices-image img {
+  margin-top: 3px; 
+}
+.button-box{
+  gap: 20px;
+}
+.next-button {
+  width: 25px;
+  height: 25px;
+}
+.back-button{
+  width: 25px;
+  height: 25px;
+}
+.back-button i{
+  font-size: 17px;
+}
+.next-button i{
+  font-size: 17px;
+}
+.title-Devices{
+  margin-top: 5px;
+  font-size: 5px;
+  line-height: 1.4;
+}
+.price-Devices {
+  margin-top: 5px;
+  gap: 8px;
+}
+.price {
+  font-size: 6px;
+}
+.box-btn{
+    margin-top: 6px;
+}
+.Devices-btn {
+  height: 15px;
+  border-radius: 6px;
+  font-size: 6px;
+  padding: 0 7px 0 7px;
+}
+}
+
+@media(max-width : 550px){
+.product-details{
+    width: 90%;
+    flex-direction: column;
+    gap: 30px;
+}
+.details-img{
+    width: 80%;
+    margin: 0 10%;
+    border-radius: 10px;
+    padding: 20px 5px;
+}
+.details-img .main-img{
+    width: 240px;
+}
+.imgs button{ 
+    width: 30px; 
+    height: 30px; 
+}
+.details-text{
+    width: 80%;
+    margin: 0 10px;
+    gap: 20px;
+}
+.Price-mobail span{
+    font-size: 17px;
+}
+.Buy-btn{
+    gap: 20px;
+}
+.Buy-btn button{
+    width: 150px;
+    height: 30px;
+}
+.Qty-btn{
+    gap: 13px;
+    font-size: 12px;
+}
+.Qty-btn i{
+   font-size: 17px;
+}
+.Add-btn{
+    font-size: 10px;
+}
+
+.CustomerReviews-box{
+  border-radius: 15px;
+  margin-top: 10px;
+  gap: 5px;
+}
+.CustomerReviews-card{
+  width: 98%;
+  margin: 10px 1%;
+  gap: 5px
+}
+.user-box{
+  gap: 10px;
+}
+.user-i{
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 17px;
+  padding: 7px;
+}
+.CustomerReviews-text{
+  gap: 7px;
+}
+.user-name{
+  font-size: 10px;
+}
+.user-data{
+  font-size: 10px;
+}
+.Reviews-user{
+  padding: 0px 10px 0px 10px;
+  gap: 5px;
+}
+.stars-box{
+  gap: 5px;
+}
+.stars-box i{
+   font-size: 10px;
+}
+.user-Message{
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.send-Reviews{
+  border-radius: 15px;
+  margin-top: 15px;
+  gap: 10px;
+  padding: 10px;
+}
+.send-icon{
+  gap: 10px;
+  margin-top: 10px;
+}
+.send-icon i{
+  font-size: 15px;
+
+}
+.send-icon span{
+  font-size: 12px;
+}
+.help-text{
+  font-size: 11px;
+}
+.user-star{
+  gap: 5px;
+}
+.user-star p{
+  font-size: 10px;
+  font-weight: bold;
+}
+.user-star i{
+  font-size: 10px;
+}
+
+.text-Reviews-user{
+  width: 80%;
+  margin: 5px 10%;
+  height: 30px;
+  padding-right: 20px;
+}
+.text-Reviews-user::placeholder{
+  font-size: 8px;
+}
+.box-btn-Reviews{
+  width: 100%;
+  padding-left: 0px;
+}
+.btn-Reviews{
+  width: 85px;
+  height: 25px;
+  padding: 0px;
+  border-radius: 8px;
+  left: 45px;
+  font-size: 10px;
+}
+}
+
+@media(max-width : 450px){
+body{
+    margin-top: 60px;
+}
+.navbar{
+    width: 20%;
+    right: -20px;
+    top: 20px;
+    padding: 0px 10px 10px 10px;
+    border-radius: 10px;
+    transition: all 1s ease;
+    margin-top: 10px;
+}
+.width{
+    background-color: white;
+}
+.hamburger {
+    right: -10px;
+    top: -8px;
+    font-size: 20px;
+}
+.navbar.menu-open .links {
+    gap: 3px;
+}
+.navbar.menu-open .nav-link {
+    font-size: 7px;
+}
+.navbar.menu-open .logo-title {
+    font-size: 13px;
+    margin-bottom: 0px;
+}
+.navbar.menu-open .icon-nav {
+    margin-top: 0px;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.breadcrumb{
+    gap: 5px;
+}
+.breadcrumb-link{
+    font-size: 10px;
+}
+.breadcrumb-text{
+    font-size: 10px;
+}
+
+
+.Tabs{
+    margin: 20px 5%;
+    gap: 25px;
+}
+.link-tab{
+    font-size: 13px;
+}
+
+.Tabs-text {
+    margin: 15px 5%;
+}
+.Tabs-text span{
+    font-size: 11px;
+}
+
+.Devices-card{
+  flex: 0 0 calc((100% - 20px) / 3);
+}
+}
+
+@media(max-width : 400px){
+
+.user-box{
+  gap: 5px;
+}
+.user-i{
+  width: 25px;
+  height: 25px;
+  font-size: 13px;
+  padding: 6px;
+}
+.CustomerReviews-text{
+  gap: 5px;
+}
+.user-name{
+  font-size: 7px;
+}
+.user-data{
+  font-size: 7px;
+}
+.Reviews-user{
+  padding: 0px 5px 0px 5px;
+  gap: 5px;
+}
+.stars-box i{
+   font-size: 7px;
+}
+.user-Message{
+  font-size: 7px;
+  line-height: 1.4;
+}
+
+.send-icon{
+  gap: 7px;
+}
+.send-icon i{
+  font-size: 10px;
+
+}
+.send-icon span{
+  font-size: 10px;
+}
+.help-text{
+  font-size: 9px;
+}
+.user-star{
+  gap: 5px;
+}
+.user-star p{
+  font-size: 7px;
+  font-weight: bold;
+}
+.user-star i{
+  font-size: 7px;
+}
+
+.text-Reviews-user{
+  height: 20px;
+}
+.text-Reviews-user::placeholder{
+  font-size: 6px;
+}
+.btn-Reviews{
+  width: 65px;
+  height: 20px;
+  left: 35px;
+  font-size: 7px;
+}
+}
+
+@media(max-width : 370px){
+.details-img .main-img{
+    width: 180px;
+}
+.imgs button{ 
+    width: 25px; 
+    height: 25px; 
+}
+.name-product {
+      font-size: 12px;
+      line-height: 1.2;
+}
+.Color-Options span {
+      font-size: 12px;
+}
+.ssd-options span{
+    font-size: 12px;
+}
+.ssd{
+   gap: 15px;
+}
+.ssd button{
+    width: 70px;
+    height: 20px;
+    font-size: 10px;
+    border-radius: 5px;
+}
+.Price-mobail span{
+    font-size: 15px;
+}
+.Buy-btn{
+    gap: 15px;
+}
+.Buy-btn button{
+    width: 120px;
+    height: 20px;
+    border-radius: 5px;
+}
+.Qty-btn{
+    gap: 13px;
+    font-size: 11px;
+}
+.Qty-btn i{
+   font-size: 15px;
+}
+.Add-btn{
+    font-size: 10px;
+}
+}
+
+@media(max-width : 360px){
+.Devices{
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.Devices-title h2{
+  font-size: 12px;
+}
+.Devices-all{
+  font-size: 13px;
+}
+.Devices-cards{
+  gap: 8px;
+}
+.box-Devices{
+  padding-top: 10px;
+  padding-bottom: 10px;
+  gap: 4px;
+}
+.Devices-card {
+  height: 150px;
+  border-radius: 5px;
+  padding: 5px 5px;
+}
+.bookmark {
+  top: 3px;
+  right: 5px;
+  font-size: 10px;
+}
+.Devices-image {
+  height: 70px;
+  margin-top: 8px;
+}
+.Devices-image img {
+  margin-top: 4px; 
+}
+.button-box{
+  gap: 25px;
+}
+.next-button {
+  width: 25px;
+  height: 25px;
+}
+.back-button{
+  width: 25px;
+  height: 25px;
+}
+.back-button i{
+  font-size: 17px;
+}
+.next-button i{
+  font-size: 17px;
+}
+.title-Devices{
+  margin-top: 4px;
+  font-size: 5px;
+}
+.price-Devices {
+  margin-top: 0px;
+  gap: 8px;
+}
+.price {
+  font-size: 4px;
+}
+.box-btn{
+    margin-top: 6px;
+}
+.Devices-btn {
+  height: 10px;
+  border-radius: 5px;
+  font-size: 5px;
+  padding: 0 5px 0 5px;
+}
+}

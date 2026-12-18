@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopping cart</title>
+    <link rel="stylesheet" href="shoping.css">
+    <link rel="stylesheet" href="nf.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+
+        <nav class="navbar">
+
+            <button class="hamburger" id="hamburger">
+            <i class="bi bi-list"></i>
+            </button>
+   
+            <div class="links">
+            <span class="logo-title">Logo</span>
+            <a class="nav-link" href="index.html">صفحه اصلی</a>
+            <a class="nav-link" href="index.html#categories">دسته بندی ها</a>
+            <a class="nav-link" href="index.html#product">پیشنهاد ویژه </a>
+            <a class="nav-link" href="index.html#Devices">محصولات</a>
+            <a class="nav-link" href="index.html#berands">برند ها</a>
+            <a class="nav-link" href="index.html#contactUs">ارتباط با ما</a>
+            </div>
+
+            <div class="icon-nav">
+                <i class="bi bi-cart2" href="shoping.html"></i>
+                <i class="bi bi-person"></i>
+            </div>
+
+        </nav>
+
+        <section class="breadcrumb">
+            <a href="index.html" class="breadcrumb-link">صفحه اصلی</a>
+            <span class="breadcrumb-text"> > </span>
+            <a href="shoping.html" class="breadcrumb-link">سبد خرید</a>
+        </section>
+
+        <section class="Page-number">
+            <div class="Page One">1</div>
+            ---
+            <div class="Page Two">2</div>
+            ---
+            <div class="Page Three">3</div>
+        </section>
+        
+
+        <!-- محتویات صفحه اول بخش خرید -->
+
+        <section class="Shopping-cart">
+
+        <span class="Shopping-Title">
+            <i class="bi bi-cart shoping-icon"></i> 
+            سبد خرید
+        </span>
+
+        <p class="Shopping-Text">
+            محصولات انتخابی شما در این بخش نمایش داده میشود.
+        </p>
+
+
+        <div class="orders">
+
+            <div class="total">
+                 <!-- محل قرار گیری کارت های صفحه تایید خرید -->
+            </div>
+
+ 
+           <div class="invoice">
+
+            <span class="invoice-Title">خلاصه سفارش</span>
+
+              <div class="sumTitle">
+                <span class="invoice-General">
+                    جمع کل محصولات (<span class="tedad">1</span> کالا)
+                </span>
+                <span class="Title-Price"></span>
+              </div>
+
+              <div class="sumTitle">
+                 <span class=" invoice-General">هزینه ارسال</span>
+                 <span class="shipping-CoastPrice">رایگان</span>
+              </div>
+
+            <div class="sumTitle">
+                <span class="invoice-General">تخفیف</span>
+                <span class="discountPrice">---</span>
+            </div>
+
+            <hr class="custom-divider">
+
+            <div class="sumTitle">
+                <p class="invoice-General">مبلغ قابل پرداخت</p>
+                <span class="payable-Price">2.562.000</span>
+            </div>
+            
+            <button class="invoice-Button">
+                <i class="bi bi-cart3"></i>
+                 ادامه فرایند خرید 
+            </button>
+
+            <a href="index.html" class="back-ToStore">بازگشت به فروشگاه</a>
+
+           </div>
+
+        </div>
+
+        </section>
+
+        <section class="Devices" id="Favorites-section">
+
+          <div class="Devices-title">
+          <h2>
+            <i class="bi bi-bookmark"></i>
+             مورد علاقه ها
+          </h2>
+          <button class="Devices-all" data-href="mobil.html">
+           مشاهده همه
+          </button>
+          </div>
+
+       
+          <div class="box-Devices">
+
+          <div class="Devices-cards">
+
+
+          </div>
+
+         </div>
+
+         <div class="button-box">
+         <button class="next-button" id="next-button">
+         <i class="bi bi-caret-right"></i>
+         </button>
+
+         <button class="back-button" id="back-button">
+         <i class="bi bi-caret-left"></i>
+        </button>
+         </div>
+
+        </section>
+
+        <!-- محتویات صفحه اول بخش خرید -->
+
+        <!-- ----- -->
+
+        <!-- محتویات صفحه دوم بخش سبد خرید -->
+
+        <section class="form hidden">
+
+            <span class="Shopping-Title">
+            <i class="bi bi-cart shoping-icon"></i> 
+            تکمیل فرایند خرید 
+            </span>
+
+            <form action="">
+
+            <label for="name-box">نام و نام خانوادگی <span class="red-text-form">*</span></label>
+            <input type="text" id="name-box" class="input-box" placeholder="نام و نام خانوادگی خود را وارد کنید ...">
+            <small class="error-message" id="name-error"></small>
+
+            <label for="number-box">شماره تماس <span class="red-text-form">*</span></label>
+            <input type="text" inputmode="numeric" id="number-box" class="input-box" placeholder="شماره تماس خود را وارد کنید ...">
+            <small class="error-message" id="nomber-error"></small>
+
+            <label for="location-box">آدرس <span class="red-text-form">*</span></label>
+            <input type="text" id="location-box" class="input-box" placeholder="  آدرس خود را کامل وارد کنید ...">
+            <small class="error-message" id="location-error"></small>
+
+            <label for="PostalCode-box">کد پستی <span class="red-text-form">*</span></label>
+            <input type="text" inputmode="numeric" id="PostalCode-box" class="input-box" placeholder="کد پستی خود را وارد کنید ...">
+            <small class="error-message" id="PostalCode-error"></small>
+
+            </form>
+
+            <div class="box-btn-form">
+            <button type="button" class="form-btn">
+                تایید و ادامه خرید
+            </button>
+            </div>
+
+        </section>
+
+        <!-- محتویات صفحه دوم بخش سبد خرید -->
+
+        <!-- ------ -->
+
+        <!-- محتویات صفحه سوم بخش سبد خرید -->
+
+        <section class="Checkout hidden">
+
+            <div class="Personal-Details">
+
+                <div class="Details-title">
+                    <i class="bi bi-person"></i>
+                    <span>اطلاعات شما</span>
+                </div>
+
+                <div class="Details name">
+                    <p>نام و نام خانوادگی:</p>
+                    <span id="Details-name"></span>
+                </div>
+
+                <div class="Details number">
+                  <p>شماره تلفن:</p>
+                  <span id="Details-number"></span>
+                </div>
+
+                <div class="Details location">
+                    <p>ادرس:</p>
+                    <span id="Details-location"></span>
+                </div>
+
+                <div class="Details codepostal">
+                    <p>کد پستی:</p>
+                    <span id="Details-codepostal"></span>
+                </div>
+
+                <hr>
+
+               <div class="radio-group">
+
+                 <label class="radio-label">
+                <input type="radio" name="shipping" value="express" checked>
+                پرداخت انلاین درگاه بانکی
+                </label>
+
+               <label class="radio-label">
+               <input type="radio" name="shipping" value="normal">
+               پرداخت در محل
+               </label>
+
+               </div>
+
+               <div class="Details-btn">
+                <button type="button">
+                    <i class="bi bi-box2"></i> پرداخت و ثبت سفارش
+                </button>
+
+               </div>
+
+            </div>
+
+            <div  class="Order-Details">
+
+                <div class="Order-Details-title">
+                    <i class="bi bi-box2"></i>
+                    <span>سفارشات شما</span>
+                </div>
+
+                <div class="order-Products">
+
+                <img src="./img/shopoing/mobile.png">
+
+                 <div class="order-Details-box">
+
+                 <span class="order-Details-name">
+                    گوشی موبایل شیائومی مدل Redmi A3
+                </span>
+
+                 <div class="order-Details-info">
+                    <span> رم 4 گیگابایت</span>
+                    <span> <span class="red-text">/</span> ظرفیت 128 گیگابایت</span>
+                    <span> <span class="red-text">/</span> دو سیمکارت</span>
+                 </div>
+                                 
+                 <span class="order-Details-price">65.490.000 تومان</span>
+
+                 <div class="order-box-color">
+                    <div class="order-Details-color"></div>
+                    <span class="color-Details-text">رنگ مشکی</span>
+                 </div>
+
+                 
+                 </div>
+
+                
+                </div>
+
+                
+                    <button class="btn-total">
+                        <i class="bi bi-caret-left-fill"></i>
+                    </button>
+                
+
+
+                <hr>
+
+              <div class="invoice-box">
+
+                <div class="sumTitle">
+                <span class="invoice-General">
+                    جمع کل محصولات 
+                </span>
+                <span class="Title-Price">
+                2.562.000 تومان</span>
+              </div>
+
+              <div class="sumTitle">
+                 <span class=" invoice-General">هزینه ارسال</span>
+                 <span class="shipping-CoastPrice">رایگان</span>
+              </div>
+
+              <div class="sumTitle">
+                <span class="invoice-General">تخفیف</span>
+                <span class="discountPrice">---</span>
+              </div>
+
+              </div>
+
+              <hr>
+
+              <div class="sumTitle">
+                <span class="invoice-General">
+                   مبلغ قابل پرداخت
+                </span>
+                <span class="Title-Price">
+                2.562.000 تومان</span>
+              </div>
+
+              <div class="Coupon-box">
+                <input type="text" id="Coupon" class="Coupon-input" placeholder="کد تخفیف دارید؟">
+
+                <button class="Coupon-btn">
+                    اعمال  
+                </button>
+            
+              </div>
+
+
+
+            </div>
+
+        </section>
+
+        <!-- محتویات صفحه سوم بخش سبد خرید -->
+
+
+        <footer class="footer">
+         <svg class="footer-wave" viewBox="0 0 1440 50" preserveAspectRatio="none" aria-hidden="true">
+         <path d="M0,0 
+               L1440,0 
+               L1440,14 
+               C1250,0 1100,10 900,24 
+               C700,38 520,36 340,28 
+               C200,22 90,26 0,36 Z" 
+               fill="#fff"/>
+          </svg>
+
+        <div class="footer-inner">
+
+        <div class="links-footer">
+
+
+         <div class="col">
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="index.html">صفحه اصلی</a></li>
+          <li><a href="index.html#categories">دسته بندی ها</a></li>
+          <li><a href="index.html#product">پیشنهاد ویژه</a></li>
+          <li><a href="index.html#Devices">همه محصولات</a></li> 
+          <li><a href="index.html#berands">برندها</a></li>
+        </ul>
+         </div>
+
+         <div class="col">
+        <h4>خدمات مشتریان</h4>
+        <ul>
+          <li><a href="index.html#faq">سوالات متداول</a></li>
+          <li><a href="#">بازگشت کالا</a></li>
+          <li><a href="#">پیگیری سفارش</a></li>
+          <li><a href="index.html#contactUs">ارتباط با ما</a></li> 
+        </ul>
+         </div>
+         </div>
+
+         <div class="contact-footer">
+      <p class="title">روز های شنبه تا چهارشنبه از ساعت 9 الی 21 پاسخگوی شما هستیم</p>
+
+      <div class="phones">
+        <a href="tel:09132564859">
+          <i class="bi bi-telephone"></i>
+          09132564859
+        </a>
+        <a href="tel:09132564859">
+          <i class="bi bi-telephone"></i>
+          09132564859
+        </a>
+      </div>
+
+      <div class="socials">
+        <a href="#" aria-label="شبکه اجتماعی ۱"></a>
+        <a href="#" aria-label="شبکه اجتماعی ۲"></a>
+        <a href="#" aria-label="شبکه اجتماعی ۳"></a>
+        <a href="#" aria-label="شبکه اجتماعی ۴"></a>
+      </div>
+
+      <p class="follow">مارا در شبکه های اجتماعی دنبال کنید.</p>
+         </div>
+
+        </div>
+        </footer>
+
+
+    
+    <script src="card.js"></script>
+    <script src="nav.js"></script>
+    <script src="common.js" defer></script>
+    <script src="shoping.js" defer></script>
+</body>
+</html>

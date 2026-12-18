@@ -1,0 +1,246 @@
+:root{
+    --color-redmain:#ff0000;
+    --color-secendery: #5b6465;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form{
+    width: 400px;
+    display: flex;
+    flex-direction:column;
+    border: 2px solid var(--color-redmain);
+    border-radius: 5px;
+    padding: 0px 25px 20px 25px;
+    border-radius: 15px;
+}
+.close-box{
+    text-align: left;
+    margin-top: 10px;
+}
+.close-box button{
+    background: none;
+    border: none;
+}
+.close-box i{
+  font-size: 40px;
+  color: var(--color-redmain);
+}
+.div-title{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+.title{
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--color-redmain);
+    margin : 0 ;  
+}
+.text-title{
+    color: var(--color-secendery);
+    margin-top: 3px;
+}
+img{
+    width: 270px;
+    height: 150px;
+}
+.input-box{
+    position: relative;
+    margin-bottom: 30px;
+}
+.input-box i{
+    position: absolute;
+    right:15px;
+    top: 45px;
+    font-size: 20px;
+}
+input::placeholder{
+    color: var(--color-secendery);
+    font-size: 15PX;
+}
+.label{
+    margin-bottom: 10px;
+    font-size: larger;
+    font-weight: bold;
+}
+.red-star{
+    color: var(--color-redmain);
+}
+.input{
+    width: 100%;
+    padding-right: 45px;
+    box-sizing: border-box;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+    border:  1px solid black;
+}
+.input:focus {
+    outline: none;
+    border-color: #a6a6a6;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+label:has(+ .input:focus){
+    color: var(--color-redmain);
+}
+.input-box:focus-within i{
+    color: var(--color-redmain);
+}
+.name::placeholder{
+   text-align: left;
+   direction: ltr;
+}
+.name{
+   text-align: left;
+   direction: ltr;
+   padding-left: 5px;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.button button{
+    background-color: var(--color-redmain);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 55px;
+    font-size: 20px;
+    width: 60%;
+    transition: all 0.5s ease;
+}
+.button button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px var(--color-redmain);
+}
+.button button:active{
+    transform: translateY(-3px);
+}
+.login{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.login a{
+    color: var(--color-redmain);
+    text-decoration: none;
+}
+
+
+
+
+
+@media (max-width: 400px) {
+
+.form{
+    width: 300px;
+    border: 2px solid var(--color-redmain);
+    border-radius: 3px;
+    padding: 0px 15px 10px 15px;
+}
+
+.close-box{
+    margin-top: 10px;
+}
+
+.close-box i{
+  font-size: 20px;
+}
+
+.div-title{
+    margin-bottom: 20px;
+}
+
+.title{
+    font-size: x-large;
+}
+
+.text-title{
+    margin-top: 2px;
+}
+
+img{
+    width: 200px;
+    height: 100px;
+}
+
+.input-box{
+    margin-bottom: 15px;
+}
+
+.input-box i{
+    font-size: 15px;
+    top: 38px;
+}
+
+input::placeholder{
+    font-size: 13PX;
+}
+
+.label{
+    margin-bottom: 8px;
+    font-size: small;
+}
+
+.input{
+    width: 100%;
+    padding-right: 40px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    margin-top: 8px;
+    border-radius: 4px ;
+}
+
+.name{
+   padding-left: 4px;
+}
+
+.button{
+    margin-top: 12px;
+}
+
+.button button{
+    border-radius: 4px;
+    padding: 10px 50px;
+    font-size: small;
+}
+
+}
+
+/* اعتبارسنجی زنده: تا قبل از تعامل، کادر خنثی می‌ماند. */
+.input {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.input.is-invalid {
+    border: 1px solid #c62828;
+    box-shadow: 0 5px 15px rgba(198, 40, 40, 0.28);
+}
+.input.is-valid {
+    border: 1px solid #237a3b;
+    box-shadow: 0 5px 15px rgba(35, 122, 59, 0.25);
+}
+.input.is-invalid:focus {
+    border-color: #c62828;
+    box-shadow: 0 5px 15px rgba(198, 40, 40, 0.35);
+}
+.input.is-valid:focus {
+    border-color: #237a3b;
+    box-shadow: 0 5px 15px rgba(35, 122, 59, 0.32);
+}
+.field-message {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+

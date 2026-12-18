@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود به حساب کاربری</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <section class="form">
+        <form id="loginForm" novalidate>
+            <div class="close-box">
+                <button type="button" class="close-form" aria-label="بازگشت" title="بازگشت">
+                    <i class="bi bi-x"></i>
+                </button>
+            </div>
+            <div class="div-title">
+                <p class="title">ورود به فروشگاه</p>
+                <p class="text-title">به حساب خود وارد شوید و خرید خود را انجام دهید</p>
+                <img src="./img/header/bac.header.png" alt="لوگوی فروشگاه">
+            </div>
+            <div class="input-box">
+                <label class="label" for="loginIdentifier">شماره تلفن یا ایمیل <span class="red-star">*</span></label>
+                <input class="input name" id="loginIdentifier" name="identifier" type="text"
+                       placeholder="abcd@gmail.com / 09123456789" autocomplete="username" required
+                       aria-describedby="identifierMessage">
+                <i class="bi bi-person-fill" aria-hidden="true"></i>
+                <small id="identifierMessage" class="field-message" aria-live="polite"></small>
+            </div>
+            <div class="input-box">
+                <label class="label" for="password">رمز عبور <span class="red-star">*</span></label>
+                <input class="input" id="password" name="password" type="password"
+                       placeholder="رمز عبور خود را وارد کنید" autocomplete="current-password" required>
+                <i class="bi bi-eye-fill password-toggle" role="button" tabindex="0" aria-label="نمایش یا مخفی کردن رمز عبور"></i>
+                <small id="passwordMessage" class="field-message" aria-live="polite"></small>
+            </div>
+            <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+            <div class="input-box button">
+                <button type="submit">ورود</button>
+            </div>
+            <div class="input-box login">
+                <p>حساب کاربری ندارید؟</p>
+                <a href="signup.html">ثبت‌نام کنید</a>
+            </div>
+        </form>
+    </section>
+    
+    <script src="login.js" defer></script>
+</body>
+</html>
